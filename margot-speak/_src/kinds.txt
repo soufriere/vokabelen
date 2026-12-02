@@ -1,0 +1,17 @@
+# What each card is for. Default: one word (with article) = a card to learn; anything longer = a sentence, multiple choice only.
+# learn = longer fixed expressions that are still learnt as cards
+learn: gudde-moien gudde-metteg gudden-owend gutt-nuecht bis-geschwenn bis-muer scheinen-dag scheinen-owend merci-villmools wann-ech-gelift
+learn: keng-ursaach kee-problem gudden-appetit wei-vill frend gar-geschitt gutt-besserung s4-bis-herno sech-ausrouen s6-spadseiere-goen kommen-aus
+learn: nach-net och-net net-mei s4-guer-net s4-zu-fouss s4-bei-eis s4-all-keier s4-nach-eng-keier s4-et-gett datt-dass dobai-dozougeheieren s4-heess-kakao
+# quiz = single words that are only tested (compound numbers: the parts are learnt on their own)
+quiz: eenanzwanzeg veierandresseg fennefaveierzeg aachtasiwwenzeg
+# drop = variations of words that are cards already; these ids are retired and must not be reused
+drop: zweeanzwanzeg fennefanzwanzeg siwenandresseg eenaveierzeg nengaveierzeg draiasechzeg nengasechzeg
+drop: fennef-cent een-euro-fofzeg zwee-euro-veierzeg zwee-euro-fennefaveierzeg drai-euro-an-zeng-cent veier-euro-fofzeg veier-euro-nonzeg zwielef-euro-fofzeng
+drop: et-ass-eng-auer et-ass-zwou-auer et-ass-drai-auer et-ass-zeng-vir-veier
+drop: meindes denschdes mettwochs donneschdes freides sonndes e-samschdeg
+drop: mir-geet-et-gutt-an-iech mir-geet-et-gutt-an-dir ech-heesche-margot ech-wunnen-zu-schieren wei-geet-et-iech-haut s5-dat-ass-alles ze-speit virun-enger-stonn
+drop: hie-seet si-seet hatt-seet mai-papp meng-mamm e-glas-wain s5-e-glas-waasser s5-e-steck-appeltaart mat-mellech ouni-zocker
+drop: eng-flasch-mellech zwou-flasche-waasser e-pak-botter eng-kescht-appel eng-dosen-eeer en-halwe-kilo mam-auto mam-zuch mam-bus s4-mam-velo
+drop: s4-zwee-breit s4-frescht-brout s4-just-waasser s4-beim-backer s4-op-de-maart s4-an-de-besch s4-an-d-stad s4-mat-mengem-mann
+drop: s4-ech-kommen-no-der-aarbecht s4-en-neit-wuert akafe-goen doheem-bleiwen schlofe-goen s4-et-bleift-doheem s4-ginn-heem bar-bezuelen s4-verkeeft

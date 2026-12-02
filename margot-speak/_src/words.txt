@@ -1,0 +1,421 @@
+# Margot — extra words on top of Lëtz Speak.  id | lb | fr | cat (num, s0..s10) | note
+# ids are permanent (progress and audio are keyed by them): never change one.
+dresseg | drësseg | 30 | num |
+veierzeg | véierzeg | 40 | num |
+fofzeg | fofzeg | 50 | num |
+sechzeg | sechzeg | 60 | num | sechzeg (60) ≠ siechzéng (16)
+siwwenzeg | siwwenzeg | 70 | num |
+achtzeg | achtzeg | 80 | num |
+nonzeg | nonzeg | 90 | num |
+honnert | honnert | 100 | num |
+eenanzwanzeg | eenanzwanzeg | 21 | num | l'unité d'abord : un-et-vingt
+zweeanzwanzeg | zweeanzwanzeg | 22 | num |
+fennefanzwanzeg | fënnefanzwanzeg | 25 | num |
+veierandresseg | véierandrësseg | 34 | num |
+siwenandresseg | siwenandrësseg | 37 | num |
+eenaveierzeg | eenavéierzeg | 41 | num |
+fennefaveierzeg | fënnefavéierzeg | 45 | num |
+nengaveierzeg | néngavéierzeg | 49 | num |
+draiasechzeg | dräiasechzeg | 63 | num |
+nengasechzeg | néngasechzeg | 69 | num |
+aachtasiwwenzeg | aachtasiwwenzeg | 78 | num |
+fennef-cent | fënnef Cent | 0,05 € | num |
+een-euro-fofzeg | een Euro fofzeg | 1,50 € | num |
+zwee-euro-veierzeg | zwee Euro véierzeg | 2,40 € | num |
+zwee-euro-fennefaveierzeg | zwee Euro fënnefavéierzeg | 2,45 € | num |
+drai-euro-an-zeng-cent | dräi Euro an zéng Cent | 3,10 € | num |
+veier-euro-fofzeg | véier Euro fofzeg | 4,50 € | num |
+veier-euro-nonzeg | véier Euro nonzeg | 4,90 € | num |
+zwielef-euro-fofzeng | zwielef Euro fofzéng | 12,15 € | num |
+et-ass-eng-auer | Et ass eng Auer. | Il est 1 h 00. | num |
+et-ass-zwou-auer | Et ass zwou Auer. | Il est 2 h 00. | num |
+et-ass-drai-auer | Et ass dräi Auer. | Il est 3 h 00. | num |
+et-ass-fennef-op-drai | Et ass fënnef op dräi. | Il est 3 h 05. | num |
+et-ass-veierel-op-drai | Et ass Véierel op dräi. | Il est 3 h 15. | num |
+et-ass-hallwer-veier | Et ass hallwer véier. | Il est 3 h 30. | num | « à moitié vers quatre » : pas 4 h 30
+et-ass-veierel-vir-veier | Et ass Véierel vir véier. | Il est 3 h 45. | num |
+et-ass-zeng-vir-veier | Et ass zéng vir véier. | Il est 3 h 50. | num |
+ech-hatt-gar-e-kilo-gromperen | Ech hätt gär e Kilo Gromperen. | Je voudrais un kilo de pommes de terre. | s10 |
+wat-kascht-de-keis | Wat kascht de Kéis? | Combien coûte le fromage ? | s10 |
+da-huelen-ech-en-halwe-kilo | Da huelen ech en halwe Kilo. | Alors je prends un demi-kilo. | s10 |
+soss-nach-eppes | Soss nach eppes? | Autre chose ? | s10 |
+nee-dat-ass-alles | Nee, dat ass alles. | Non, c'est tout. | s10 |
+wei-vill-kascht-dat-zesummen | Wéi vill kascht dat zesummen? | Ça fait combien en tout ? | s10 |
+dat-mecht-euro | Dat mécht … Euro. | Ça fait … euros. | s10 |
+mat-der-kaart-oder-bar | Mat der Kaart oder bar? | Par carte ou en espèces ? | s10 |
+bar-wann-ech-gelift | Bar, wann ech gelift. | En espèces, s'il vous plaît. | s10 |
+hei-ass-aren-ticket | Hei ass Ären Ticket. | Voici votre ticket. | s10 |
+scheine-weekend | Schéine Weekend! | Bon week-end ! | s10 |
+d-verkeeferin | d'Verkeeferin | la vendeuse | s10 |
+de-supermarche | de Supermarché | le supermarché | s10 |
+d-lescht | d'Lëscht | la liste | s10 |
+e-kilo | e Kilo | un kilo | s10 |
+en-halwe-kilo | en halwe Kilo | un demi-kilo | s10 |
+eng-flasch-mellech | eng Fläsch Mëllech | une bouteille de lait | s10 |
+zwou-flasche-waasser | zwou Fläsche Waasser | deux bouteilles d'eau | s10 |
+e-pak-botter | e Pak Botter | un paquet de beurre | s10 |
+eng-kescht-appel | eng Këscht Äppel | une caisse de pommes | s10 |
+eng-dosen-eeer | eng Dosen Eeër | une douzaine d'œufs | s10 |
+e-steck | e Stéck | un morceau | s10 |
+e-liter | e Liter | un litre | s10 |
+mir-brauchen | Mir brauchen … | Il nous faut … | s10 |
+brauchen | brauchen | avoir besoin (de) | s10 |
+huelen | huelen | prendre | s10 |
+kaschten | kaschten | coûter | s10 |
+bezuelen-m | bezuelen | payer | s10 |
+bar-bezuelen | bar bezuelen | payer en espèces | s10 |
+schreiwen | schreiwen | écrire | s10 |
+zesummen | zesummen | ensemble | s10 |
+genee | genee | exactement | s10 |
+weini-hues-du-gebuertsdag | Wéini hues du Gebuertsdag? | C'est quand ton anniversaire ? | s10 |
+d-telefonsnummer | d'Telefonsnummer | le numéro de téléphone | s10 |
+wei-war-dain-dag | Wéi war däin Dag? | Comment était ta journée ? | s9 |
+hues-du-honger | Hues du Honger? | Tu as faim ? | s9 |
+ech-hunn-honger | Ech hunn Honger. | J'ai faim. | s9 |
+ech-hunn-duuscht | Ech hunn Duuscht. | J'ai soif. | s9 |
+wat-iesse-mir-haut-owend | Wat iesse mir haut Owend? | Qu'est-ce qu'on mange ce soir ? | s9 |
+d-nuddelen | d'Nuddelen | les pâtes | s9 |
+ech-well-leiwer | Ech wëll léiwer … | Je préfère … | s9 |
+kann-ech-hellefen | Kann ech hëllefen? | Je peux aider ? | s9 |
+den-desch-decken | den Dësch decken | mettre la table | s9 |
+d-taller | d'Telleren | les assiettes | s9 |
+de-schaf | de Schaf | le placard | s9 |
+ofwaschen | ofwäschen | faire la vaisselle | s9 |
+botzen | botzen | nettoyer | s9 |
+akafe-goen | akafe goen | faire les courses | s9 |
+du-bass-leif | Du bass léif! | Tu es adorable ! | s9 |
+ech-hunn-dech-gar | Ech hunn dech gär. | Je t'aime. | s9 |
+ech-dech-och | Ech dech och. | Moi aussi (je t'aime). | s9 |
+dat-ass-leif | Dat ass léif. | C'est gentil. | s9 |
+gar-geschitt | Gär geschitt! | Avec plaisir ! / De rien ! | s9 |
+gutt-iddi | Gutt Iddi! | Bonne idée ! | s9 |
+dat-ass-mir-egal | Dat ass mir egal. | Ça m'est égal. | s9 |
+ech-si-net-averstan | Ech si net averstan. | Je ne suis pas d'accord. | s9 |
+et-deet-mir-leed | Et deet mir leed. | Je suis désolé(e). | s9 |
+d-schweiermamm | d'Schwéiermamm | la belle-mère | s9 |
+de-schweierpapp | de Schwéierpapp | le beau-père | s9 |
+d-frendin | d'Frëndin | la copine / l'amie | s9 |
+mai-papp | mäi Papp | mon père | s9 |
+meng-mamm | meng Mamm | ma mère | s9 |
+wellen | wëllen | vouloir | s9 |
+ech-kachen-gar | Ech kachen gär. | J'aime cuisiner. | s9 |
+e-glas-wain | e Glas Wäin | un verre de vin | s9 |
+vill-ze-dinn | vill ze dinn | beaucoup à faire | s9 |
+genuch | genuch | assez | s9 |
+erem | erëm | de nouveau | s9 |
+d-zeitung | d'Zeitung | le journal | s9 |
+spillen | spillen | jouer | s9 |
+de-gaart | de Gaart | le jardin | s9 |
+gemittlech | gemittlech | convivial, chaleureux | s9 |
+roueg | roueg | calme | s9 |
+midd | midd | fatigué(e) | s9 |
+schonn | schonn | déjà | s9 |
+wat-feelt-iech | Wat feelt Iech? | Qu'est-ce qui ne va pas ? | s8 | chez le médecin
+wou-deet-et-wei | Wou deet et wéi? | Où est-ce que ça fait mal ? | s8 |
+main-hals-deet-wei | Mäin Hals deet wéi. | J'ai mal à la gorge. | s8 |
+ech-hunn-kappwei | Ech hunn Kappwéi. | J'ai mal à la tête. | s8 |
+ech-hunn-halswei | Ech hunn Halswéi. | J'ai mal à la gorge. | s8 |
+ech-hunn-bauchwei | Ech hunn Bauchwéi. | J'ai mal au ventre. | s8 |
+reckwei | Réckwéi | mal au dos | s8 |
+zannwei | Zännwéi | mal aux dents | s8 |
+de-kapp | de Kapp | la tête | s8 |
+den-hals | den Hals | la gorge / le cou | s8 |
+de-bauch | de Bauch | le ventre | s8 |
+de-reck | de Réck | le dos | s8 |
+d-zann | d'Zänn | les dents | s8 |
+d-feiwer | d'Féiwer | la fièvre | s8 |
+ech-si-krank | Ech si krank. | Je suis malade. | s8 |
+ech-si-midd | Ech si midd. | Je suis fatigué(e). | s8 |
+zenter | zënter | depuis | s8 | ça continue
+virun | virun | il y a … (dans le passé) | s8 | c'est fini
+an-enger-stonn | an enger Stonn | dans une heure | s8 |
+passt-dat-iech | Passt dat Iech? | Ça vous convient ? | s8 |
+jo-dat-passt | Jo, dat passt. | Oui, ça me va. | s8 |
+besser | besser | mieux | s8 |
+schlemmer | schlëmmer | pire | s8 |
+d-apdikt | d'Apdikt | la pharmacie | s8 |
+d-rezept | d'Rezept | l'ordonnance | s8 |
+e-medikament | e Medikament | un médicament | s8 |
+d-pill | d'Pill | le comprimé | s8 |
+de-sall | de Sall | la salle d'attente | s8 |
+d-praxis | d'Praxis | le cabinet médical | s8 |
+den-termin | den Termin | le rendez-vous | s8 |
+d-spidol | d'Spidol | l'hôpital | s8 |
+den-noutdokter | den Noutdokter | le médecin de garde | s8 |
+d-gesondheet | d'Gesondheet | la santé | s8 |
+d-paus | d'Paus | la pause | s8 |
+de-spadseiergang | de Spadséiergang | la promenade | s8 |
+verschreiwen | verschreiwen | prescrire | s8 |
+uruffen | uruffen | appeler (au téléphone) | s8 |
+sollen | sollen | devoir (conseil) | s8 |
+schlofe-goen | schlofe goen | aller se coucher | s8 |
+gutt-besserung | Gutt Besserung! | Bon rétablissement ! | s8 |
+well | well | parce que | s7 | le verbe part à la fin
+daerfen | däerfen | avoir le droit | s7 |
+wei-vill-auer-ass-et | Wéi vill Auer ass et? | Quelle heure est-il ? | s7 |
+wat-ass-lass | Wat ass lass? | Qu'est-ce qui se passe ? | s7 |
+fortgoen | fortgoen | partir | s7 |
+doheem-bleiwen | doheem bleiwen | rester à la maison | s7 |
+sech-ausrouen | sech ausrouen | se reposer | s7 |
+faerdeg | fäerdeg | fini, prêt | s7 |
+natierlech | natierlech | bien sûr | s7 |
+daerf-ech-eng-fro-stellen | Däerf ech eng Fro stellen? | Je peux poser une question ? | s7 |
+hei-daerf-een-net-femmen | Hei däerf een net fëmmen. | Ici, on n'a pas le droit de fumer. | s7 |
+virun-enger-stonn | virun enger Stonn | il y a une heure | s7 |
+zenter-drai-deeg | zënter dräi Deeg | depuis trois jours | s7 |
+eng-hallef-stonn | eng hallef Stonn | une demi-heure | s7 |
+frei | fréi | tôt | s7 |
+speit | spéit | tard | s7 |
+punktlech | pünktlech | à l'heure | s7 |
+ze-speit | ze spéit | trop tard | s7 |
+wei-ass-d-wieder | Wéi ass d'Wieder? | Quel temps fait-il ? | s7 |
+d-sonn-schengt | D'Sonn schéngt. | Le soleil brille. | s7 |
+et-ass-kal | Et ass kal. | Il fait froid. | s7 |
+et-ass-waarm | Et ass waarm. | Il fait chaud. | s7 |
+opmaachen | opmaachen | ouvrir | s7 |
+waarden | waarden | attendre | s7 |
+dobaussen | dobaussen | dehors | s7 |
+d-verspeidung | d'Verspéidung | le retard | s7 |
+d-schoul | d'Schoul | l'école | s7 |
+d-geschaft | d'Geschäft | le magasin | s7 |
+s6-kennen | kënnen | pouvoir | s6 |
+s6-mussen | mussen | devoir | s6 |
+s6-opstoen | opstoen | se lever | s6 |
+s6-ufanken | ufänken | commencer | s6 |
+s6-akafen | akafen | faire les courses | s6 |
+s6-zoumaachen | zoumaachen | fermer | s6 |
+s6-ukommen | ukommen | arriver | s6 |
+s6-hellefen | hëllefen | aider | s6 |
+s6-mengen | mengen | penser, croire | s6 |
+s6-gesinn | gesinn | voir | s6 |
+s6-spadseiere-goen | spadséiere goen | aller se promener | s6 |
+s6-ech-stinn-all-moien-em-siwen-auer-op | Ech stinn all Moien ëm siwen Auer op. | Je me lève tous les matins à sept heures. | s6 | verbe séparable / modal : 2e partie à la fin
+s6-mir-fanken-elo-mam-projet-un | Mir fänken elo mam Projet un. | Nous commençons maintenant le projet. | s6 | verbe séparable / modal : 2e partie à la fin
+s6-ech-kafen-haut-gemeis-an | Ech kafen haut Geméis an. | J'achète des légumes aujourd'hui. | s6 | verbe séparable / modal : 2e partie à la fin
+s6-si-mecht-d-dier-zou | Si mécht d'Dier zou. | Elle ferme la porte. | s6 | verbe séparable / modal : 2e partie à la fin
+s6-mir-kommen-owes-un | Mir kommen owes un. | Nous arrivons le soir. | s6 | verbe séparable / modal : 2e partie à la fin
+s6-ech-well-muer-schaffen | Ech wëll muer schaffen. | Je veux travailler demain. | s6 | verbe séparable / modal : 2e partie à la fin
+s6-du-kanns-muer-kommen | Du kanns muer kommen. | Tu peux venir demain. | s6 | verbe séparable / modal : 2e partie à la fin
+s6-mir-mussen-d-aarbecht-maachen | Mir mussen d'Aarbecht maachen. | Nous devons faire le travail. | s6 | verbe séparable / modal : 2e partie à la fin
+s6-kanns-du-mir-hellefen | Kanns du mir hëllefen? | Tu peux m'aider ? | s6 | verbe séparable / modal : 2e partie à la fin
+s5-fir-mech | Fir mech … | Pour moi … | s5 |
+s5-ech-huelen | Ech huelen … | Je prends … | s5 |
+s5-wat-hatt-dir-gar | Wat hätt Dir gär? | Qu'est-ce que vous désirez ? | s5 | formel
+s5-ass-desen-desch-frai | Ass dësen Dësch fräi? | Cette table est libre ? | s5 |
+s5-setzt-iech | Setzt Iech! | Asseyez-vous ! | s5 | formel
+s5-dat-ass-alles | Dat ass alles. | C'est tout. | s5 |
+s5-mir-welle-bezuelen | Mir wëlle bezuelen, wannechgelift. | Nous voudrions payer, s'il vous plaît. | s5 |
+s5-zesummen-oder-separat | Zesummen oder separat? | Ensemble ou séparément ? | s5 |
+s5-mat-der-kaart | mat der Kaart bezuelen | payer par carte | s5 |
+s5-hei-ass-et-gemittlech | Hei ass et gemittlech. | C'est agréable ici. | s5 |
+s5-e-glas-waasser | e Glas Waasser | un verre d'eau | s5 |
+s5-dbouneschlupp | d'Bouneschlupp | la soupe aux haricots (plat typique) | s5 |
+s5-dtaart | d'Taart | la tarte | s5 |
+s5-e-steck-appeltaart | e Stéck Äppeltaart | une part de tarte aux pommes | s5 |
+s5-de-keis | de Kéis | le fromage | s5 |
+s5-dkaart | d'Kaart | la carte (bancaire) | s5 |
+s5-den-desch | den Dësch | la table | s5 |
+s5-dserveuse | d'Serveuse | la serveuse | s5 |
+s5-heiflech | héiflech | poli | s5 |
+s5-deck | déck | épais | s5 |
+s5-speck | de Speck | le lard | s5 |
+s4-besch | Bësch | la forêt | s4 |
+s4-schei | schéi | beau / belle | s4 |
+s4-lidder | Lidder | les chansons | s4 |
+s4-muerten | Muerten | les carottes | s4 |
+s4-bouf | Bouf | le garçon (fils) | s4 |
+s4-ech | ech | je | s4 |
+s4-buch | Buch | le livre | s4 |
+s4-mech | mech | moi (réfléchi) | s4 |
+s4-scheff | Schëff | le bateau | s4 |
+s4-zuch | Zuch | le train | s4 |
+s4-plaz | Plaz | la place / l'endroit | s4 |
+s4-et-schellt | et schellt | le téléphone sonne | s4 |
+s4-setzen | sëtzen | être assis | s4 |
+s4-d-kichen | d'Kichen | la cuisine (la pièce) | s4 |
+s4-kachen | kachen | cuisiner, faire la cuisine | s4 |
+s4-ech-kachen-eppes-gutt | Ech kachen eppes gutt. | Je cuisine quelque chose de bon. | s4 |
+s4-wat-kachs-du | Wat kachs du? | Qu'est-ce que tu cuisines ? | s4 |
+s4-wat-kachs-du-gar | Wat kachs du gär? | Qu'est-ce que tu aimes cuisiner ? | s4 |
+s4-d-gromperen | d'Gromperen | les pommes de terre | s4 |
+s4-just-waasser | Just Waasser. | Juste de l'eau. | s4 |
+s4-drenks-du-waasser-oder-beier | Drénks du Waasser oder Béier? | Tu bois de l'eau ou de la bière ? | s4 |
+s4-mir-iessen-em-siwen-auer | mir iessen ëm siwen Auer | on mange à sept heures | s4 |
+s4-de-backer | de Bäcker | le boulanger | s4 |
+s4-beim-backer | beim Bäcker | chez le boulanger | s4 |
+s4-hues-du-och-brout-kaaft | Hues du och Brout kaaft? | Tu as aussi acheté du pain ? | s4 |
+s4-zwee-breit | zwee Bréit | deux pains | s4 |
+s4-wou-keefs-du-brout | Wou keefs du Brout? | Où achètes-tu le pain ? | s4 |
+s4-heess-kakao | waarme Schocki | du chocolat chaud | s4 |
+s4-wei-vill-kanner-kommen-haut | Wéi vill Kanner kommen haut? | Combien d'enfants viennent aujourd'hui ? | s4 |
+s4-wei-vill-kanner-hues-du | Wéi vill Kanner hues du? | Combien d'enfants as-tu ? | s4 |
+s4-d-meedchen | d'Meedchen | la fille (jeune fille, enfant) | s4 |
+s4-krank | krank | malade | s4 |
+s4-et-bleift-doheem | et bleift doheem | elle / il reste à la maison | s4 |
+s4-mam-velo | mam Vëlo | à vélo | s4 |
+s4-zu-fouss | zu Fouss | à pied | s4 |
+s4-no-der-aarbecht | no der Aarbecht | après le travail | s4 |
+s4-ech-kommen-no-der-aarbecht | Ech kommen no der Aarbecht. | J'arrive après le travail. | s4 |
+s4-mat-mengem-mann | mat mengem Mann | avec mon mari | s4 |
+s4-mir-sinn-a-fennef-minutten-do | Mir sinn a fënnef Minutten do. | On y est en cinq minutes. | s4 |
+s4-bis-herno | Bis herno! | À tout à l'heure ! | s4 |
+s4-bei-eis | bei eis | chez nous | s4 |
+s4-wait | wäit | loin | s4 |
+s4-guer-net | guer net | pas du tout | s4 |
+s4-just | just | juste, seulement | s4 |
+s4-ouni | ouni | sans | s4 |
+s4-iwwert | iwwert | sur, à propos de | s4 |
+s4-gar | gär | volontiers, avec plaisir | s4 |
+s4-schweier | schwéier | difficile, lourd | s4 |
+s4-ech-weess | Ech weess. | Je sais. | s4 |
+s4-jiddereen | jiddereen | tout le monde | s4 |
+s4-ech-probeieren | Ech probéieren. | J'essaie. | s4 |
+s4-an-d-stad | an d'Stad | en ville | s4 |
+s4-op-de-maart | op de Maart | au marché | s4 |
+s4-de-maart | de Maart | le marché | s4 |
+s4-an-de-besch | an de Bësch | en forêt | s4 |
+s4-de-proff | de Proff | le prof | s4 |
+s4-ginn-heem | ginn heem | rentrer à la maison | s4 |
+s4-ass-dat-esou-richteg | Ass dat esou richteg? | C'est bien comme ça ? | s4 |
+s4-d-noperen | D'Noperen | les voisins | s4 |
+s4-fesch | Fësch | le poisson | s4 |
+s4-frescht-brout | frëscht Brout | du pain frais | s4 |
+s4-et-gett | et gëtt | il y a (il existe) | s4 |
+s4-d-leit | d'Leit | les gens | s4 |
+s4-e-bauer | e Bauer | un fermier, un paysan | s4 |
+s4-verkeeft | verkeeft | (il / elle) vend | s4 |
+s4-fleesch | Fleesch | la viande | s4 |
+s4-en-anere | en anere | un autre | s4 |
+s4-hunneg | Hunneg | le miel | s4 |
+s4-d-erwuessener | d'Erwuessener | les adultes | s4 |
+s4-anescht | anescht | différemment, autre | s4 |
+s4-d-bank | d'Bänk | le banc | s4 |
+s4-duerno | duerno | ensuite, après ça | s4 |
+s4-dohin | dohin | là-bas, y | s4 |
+s4-all-keier | All Kéier | chaque fois | s4 |
+s4-en-neit-wuert | en neit Wuert | un mot nouveau | s4 |
+s4-et-reent | et reent | il pleut | s4 |
+s4-d-wieder | d'Wieder | le temps (la météo) | s4 |
+s4-d-wieder-ass-haut-net-esou-gutt | D'Wieder ass haut net esou gutt. | Le temps n'est pas si bon aujourd'hui. | s4 |
+s4-kanns-du-mei-lues-schwatzen | Kanns du méi lues schwätzen? | Tu peux parler plus lentement ? | s4 |
+s4-lues | lues | lentement | s4 |
+s4-nach-eng-keier | nach eng Kéier | encore une fois | s4 |
+s4-ech-heieren-dech-gutt | Ech héieren dech gutt. | Je t'entends bien. | s4 |
+s4-ech-verstinn-dech | ech verstinn dech | je te comprends | s4 |
+s4-mir-wunnen-net-wait-vun-arer-plaz | Mir wunnen net wäit vun Ärer Plaz. | On n'habite pas loin de chez vous. | s4 |
+s4-wunns-du-wait-vum-maart | Wunns du wäit vum Maart? | Tu habites loin du marché ? | s4 |
+s4-ass-letzebuergesch-schweier-fir-dech | Ass Lëtzebuergesch schwéier fir dech? | Le luxembourgeois est-il difficile pour toi ? | s4 |
+e-samschdeg | e Samschdeg | ce samedi (un samedi précis) | s3 |
+denschdes | dënschdes | le mardi (habituellement) | s3 |
+mettwochs | mëttwochs | le mercredi (habituellement) | s3 |
+donneschdes | donneschdes | le jeudi (habituellement) | s3 |
+freides | freides | le vendredi (habituellement) | s3 |
+dacks | dacks | souvent | s3 |
+doheem | doheem | à la maison | s3 |
+mam-auto | mam Auto | en voiture | s3 |
+mam-zuch | mam Zuch | en train | s3 |
+mam-bus | mam Bus | en bus | s3 |
+du-kanns-dat | Du kanns dat! | Tu en es capable ! | s3 | informel
+wou-schafft-dir | Wou schafft Dir? | Où travaillez-vous ? | s3 |
+wat-schwatzt-dir-doheem | Wat schwätzt Dir doheem? | Que parlez-vous à la maison ? | s3 |
+wat-sot-dir-moies | Wat sot Dir moies? | Que dites-vous le matin ? | s3 |
+wat-sot-dir-owes | Wat sot Dir owes? | Que dites-vous le soir ? | s3 |
+wou-gitt-dir-e-samschdeg | Wou gitt Dir e Samschdeg? | Où allez-vous le samedi ? | s3 |
+gitt-dir-mam-auto-oder-mam-zuch | Gitt Dir mam Auto oder mam Zuch? | Vous y allez en voiture ou en train ? | s3 |
+schafft-are-mann-och | Schafft Äre Mann och? | Votre mari travaille aussi ? | s3 |
+wat-seet-are-mann | Wat seet Äre Mann? | Que dit votre mari ? | s3 |
+schwatzt-dir-mat-den-noperen | Schwätzt Dir mat den Noperen? | Vous parlez avec les voisins ? | s3 |
+ass-letzebuergesch-meiglech-fir-iech | Ass Lëtzebuergesch méiglech fir Iech? | Le luxembourgeois est-il possible pour vous ? | s3 |
+du | du | tu (sujet) | s2 |
+dir | dir | à toi | s2 | minuscule
+dir-vous | Dir | vous (politesse) | s2 | majuscule
+iech | Iech | à vous | s2 |
+hie-seet | hie seet | il dit (un homme) | s2 |
+si-seet | si seet | elle dit (une femme) | s2 |
+hatt-seet | hatt seet | elle dit (une fille, une jeune femme) | s2 | hatt = neutre, grammaticalement correct pour une fille
+nach | nach | encore | s2 |
+nach-net | nach net | pas encore | s2 |
+och | och | aussi | s2 |
+och-net | och net | non plus | s2 |
+net-mei | net méi | ne… plus | s2 |
+meiglech | méiglech | possible | s2 |
+onmeiglech | onméiglech | impossible | s2 | préfixe on- = in-/im-
+neideg | néideg | nécessaire | s2 |
+onneideg | onnéideg | pas nécessaire, inutile | s2 | préfixe on-
+frendlech | frëndlech | aimable | s2 |
+onfrendlech | onfrëndlech | pas aimable | s2 | préfixe on-
+wei-geet-et-iech-haut | Wéi geet et Iech haut? | Comment allez-vous aujourd'hui ? | s2 | formel
+wat-war-geschter | Wat war gëschter? | C'était quel jour hier ? | s2 |
+wat-ass-muer | Wat ass muer? | Quel jour est-ce demain ? | s2 |
+schafft-dir-haut | Schafft Dir haut? | Vous travaillez aujourd'hui ? | s2 | formel
+wat-maacht-dir-e-samschdeg | Wat maacht Dir e Samschdeg? | Que faites-vous le samedi ? | s2 | formel
+ass-letzebuergesch-schweier | Ass Lëtzebuergesch schwéier? | Le luxembourgeois est-il difficile ? | s2 |
+mir-geet-et-gutt-an-iech | Mir geet et gutt. An Iech? | Je vais bien. Et vous ? | s1 | formel
+mir-geet-et-gutt-an-dir | Mir geet et gutt. An dir? | Je vais bien. Et toi ? | s1 | informel
+gutt | Gutt. | Bien. | s1 |
+net | net | pas (négation) | s1 |
+ech-heesche-margot | Ech heesche Margot. | Je m'appelle Margot. | s1 |
+ech-sinn-aus-frankraich | Ech sinn aus Frankräich. | Je viens de France. | s1 |
+ech-wunnen-zu-schieren | Ech wunnen zu Schieren. | J'habite à Schieren. | s1 |
+pardon | Pardon | Pardon | s1 |
+kommen-aus | kommen aus | venir de | s0 |
+soen | soen | dire | s0 |
+frou | frou | content | s0 |
+dnopesch | d'Nopesch | la voisine | s0 |
+de-buttek | de Buttek | le magasin | s0 |
+dkeess | d'Keess | la caisse | s0 |
+wessen | wëssen | savoir | s0 |
+vergiessen | vergiessen | oublier | s0 |
+dkou | d'Kou | la vache | s0 |
+laachen | laachen | rire | s0 |
+den-hond | den Hond | le chien | s0 |
+billen | billen | aboyer | s0 |
+datt-dass | datt / dass | que (conjonction) | s0 | envoie le verbe conjugué en toute fin de phrase
+feeler-maachen | Feeler maachen | faire des fautes | s0 |
+mierken | mierken | se rendre compte | s0 |
+dobai-dozougeheieren | dobäi- / dozougehéieren | faire partie, appartenir | s0 |
+w-d-auer | d'Auer | l'heure (sur l'horloge) | num |
+w-d-stonn | d'Stonn | l'heure (durée) | num |
+w-de-veierel | de Véierel | le quart (d'heure) | num |
+w-hallwer | hallwer … | … et demie | num | hallwer véier = 3 h 30
+w-op | op | après (pour l'heure) | num | fënnef op dräi = 3 h 05
+w-vir | vir | avant (pour l'heure) | num | zéng vir véier = 3 h 50
+w-den-euro | den Euro | l'euro | num |
+w-de-cent | de Cent | le centime | num |
+w-d-joer | d'Joer | l'an / l'année | base |
+w-al | al | âgé(e), vieux | base |
+w-d-fro | d'Fro | la question | base |
+w-bestuet | bestuet | marié(e) | base |
+w-e-bessen | e bëssen | un peu | base |
+w-d-glas | d'Glas | le verre | s10 |
+w-d-flasch | d'Fläsch | la bouteille | s10 |
+w-de-pak | de Pak | le paquet | s10 |
+w-d-kescht | d'Këscht | la caisse (de fruits) | s10 |
+w-d-dosen | d'Dosen | la douzaine | s10 |
+w-den-apel | den Apel | la pomme | s10 |
+w-d-ee | d'Ee | l'œuf | s10 | pluriel : d'Eeër
+w-de-botter | de Botter | le beurre | s10 |
+w-bar | bar | en espèces | s10 |
+w-den-honger | den Honger | la faim | s9 |
+w-den-duuscht | den Duuscht | la soif | s9 |
+w-mai | mäi | mon | s9 | mäi Papp
+w-meng | meng | ma | s9 | meng Mamm
+w-kappwei | Kappwéi | mal à la tête | s8 |
+w-halswei | Halswéi | mal à la gorge | s8 |
+w-bauchwei | Bauchwéi | mal au ventre | s8 |
+w-d-sonn | d'Sonn | le soleil | s7 |
+w-kal | kal | froid | s7 |
+w-waarm | waarm | chaud | s7 |
+w-bleiwen | bleiwen | rester | s7 |
+w-mat | mat | avec | s6 |
+w-fresch | frësch | frais | s4 |
+w-d-stad | d'Stad | la ville | s4 |
+w-d-aarbecht | d'Aarbecht | le travail | s4 |
+w-d-wuert | d'Wuert | le mot | s4 |
+w-den-auto | den Auto | la voiture | s3 |
+w-de-bus | de Bus | le bus | s3 |
+w-de-velo | de Vëlo | le vélo | s3 |
+w-hien | hien | il | s2 |
+w-si | si | elle (une femme) | s2 |
+w-hatt | hatt | elle (une fille, une jeune femme) | s2 | neutre en grammaire
+w-de-feeler | de Feeler | la faute | s0 |

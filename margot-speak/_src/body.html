@@ -1,0 +1,444 @@
+<style>
+.hero{background:var(--surface);border:1px solid var(--line);border-radius:var(--r);box-shadow:var(--shadow);padding:18px;display:flex;flex-direction:column;gap:12px}
+.streak{display:flex;align-items:center;gap:14px}
+.streak .fire{font-size:2.4rem;line-height:1}
+.streak .fire.cold{filter:grayscale(1);opacity:.45}
+.streak b{display:block;font-family:"Bricolage Grotesque",Georgia,sans-serif;font-size:1.5rem;line-height:1.15}
+.streak span{font-size:.86rem;color:var(--ink-dim)}
+.week{display:grid;grid-template-columns:repeat(7,1fr);gap:6px;text-align:center}
+.week div{font-size:.72rem;color:var(--ink-dim);font-weight:700}
+.week i{display:flex;align-items:center;justify-content:center;height:34px;margin-top:3px;border-radius:10px;background:var(--surface-2);border:1.5px solid var(--line);font-style:normal;font-size:.9rem}
+.week .on i{background:var(--moss);border-color:var(--moss);color:#fff}
+.week .today i{border-color:var(--sky);box-shadow:0 0 0 2px var(--sky-tint)}
+.go{border:0;background:var(--red);color:#fff;border-radius:16px;padding:18px;font-weight:700;font-size:1.2rem;cursor:pointer;display:flex;flex-direction:column;align-items:center;gap:2px}
+.go small{font-weight:400;font-size:.85rem;opacity:.92}
+.panel{background:var(--surface);border:1px solid var(--line);border-radius:var(--r);padding:14px 16px;display:flex;flex-direction:column;gap:10px}
+.panel h3{margin:0;font-family:"Bricolage Grotesque",Georgia,sans-serif;font-size:1.02rem;display:flex;justify-content:space-between;gap:8px;align-items:baseline}
+.panel h3 small{font:400 .78rem "Atkinson Hyperlegible",Verdana,sans-serif;color:var(--ink-dim)}
+.chart{width:100%;height:auto;display:block}
+.chart text{font:11px "Atkinson Hyperlegible",Verdana,sans-serif;fill:var(--ink-dim)}
+.chart .v{fill:var(--ink);font-weight:700}
+.chart rect{fill:var(--sky)}.chart rect.best{fill:var(--moss)}
+.chart .base{stroke:var(--line);stroke-width:1}
+.chart .ln{fill:none;stroke:var(--moss);stroke-width:2.5;stroke-linejoin:round;stroke-linecap:round}
+.chart .area{fill:var(--moss-tint)}
+.chart circle{fill:var(--moss)}
+.stats.three{grid-template-columns:repeat(3,1fr)}
+.sess{display:flex;align-items:center;gap:10px}
+.sess .track i{background:var(--sky)}
+.sess span{font-size:.8rem;color:var(--ink-dim);white-space:nowrap;font-variant-numeric:tabular-nums}
+.spk{border:1.5px solid var(--sky);background:var(--surface);color:var(--sky);border-radius:999px;width:56px;height:56px;font-size:1.5rem;cursor:pointer;align-self:center;line-height:1;padding:0}
+.word.digits{font-size:clamp(2.4rem,13vw,3.6rem);font-variant-numeric:tabular-nums}
+.opt.digits{text-align:center;font-size:1.5rem;font-variant-numeric:tabular-nums}
+.bravo{text-align:center;display:flex;flex-direction:column;gap:6px;align-items:center}
+.bravo .big{font-family:"Bricolage Grotesque",Georgia,sans-serif;font-size:3.4rem;font-weight:800;color:var(--moss);line-height:1}
+.bravo h2{margin:0;font-family:"Bricolage Grotesque",Georgia,sans-serif;font-size:1.6rem}
+.record{background:var(--amber-tint);border:1.5px solid var(--amber);border-radius:999px;padding:5px 14px;font-weight:700;font-size:.9rem}
+.reveal.cont{margin-top:2px}
+.goal .pct{font-family:"Bricolage Grotesque",Georgia,sans-serif;font-size:2.2rem;font-weight:800;color:var(--moss);line-height:1}
+.goal .line{display:flex;justify-content:space-between;align-items:flex-end;gap:10px;font-size:.86rem;color:var(--ink-dim)}
+.gbar{position:relative;padding-bottom:18px}
+.gbar .t{height:18px;border-radius:99px;background:var(--surface-2);border:1px solid var(--line);overflow:hidden;display:flex}
+.gbar .t i{display:block;height:100%;transition:width .4s}
+.gbar .t .k{background:var(--moss)}
+.gbar .t .l{background:var(--amber);opacity:.45}
+.gbar .mark{position:absolute;top:-4px;height:26px;width:3px;margin-left:-1.5px;border-radius:2px;background:var(--ink)}
+.gbar .mlbl{position:absolute;top:22px;transform:translateX(-50%);font-size:.72rem;font-weight:700;white-space:nowrap}
+.bonus{border-top:1px solid var(--line);padding-top:10px;display:flex;flex-direction:column;gap:6px}
+.bonus h4{margin:0;display:flex;justify-content:space-between;gap:8px;font-size:.92rem}
+.bonus h4 small{font-weight:400;color:var(--ink-dim)}
+.bonus .gbar{padding-bottom:0}.bonus .gbar .t{height:12px}
+.bonus.locked .gbar{opacity:.55}
+.legend i{width:10px;height:10px;border-radius:3px;background:var(--moss)}
+.legend i.l{background:var(--amber);opacity:.45}
+</style>
+
+<div class="app">
+  <header>
+    <div class="top">
+      <div>
+        <div class="flag" aria-hidden="true"><i></i><i></i><i></i></div>
+        <h1>Lëtz Speak · Margot</h1>
+      </div>
+      <button class="chip" id="sndBtn" type="button"></button>
+    </div>
+  </header>
+  <main id="main"></main>
+  <footer>
+    <span id="count"></span>
+    <span><button class="link" id="helpBtn" type="button">Mode d'emploi</button> · <button class="link" id="saveBtn" type="button">Sauvegarde</button></span>
+  </footer>
+</div>
+
+<div class="sheet" id="helpSheet" hidden>
+  <div class="sheet-card">
+    <div class="row"><h2>Mode d'emploi</h2><button class="x" data-close type="button" aria-label="Fermer">✕</button></div>
+    <ul>
+      <li><b>Une séance = environ 10 minutes.</b> Une par jour garde ta flamme 🔥 allumée.</li>
+      <li><b>Cartes :</b> écoute, <b>dis la réponse à voix haute</b>, touche la carte, puis choisis <i>Pas encore</i>, <i>Presque</i> ou <i>Je sais</i>. Sois honnête : ce qui est difficile revient.</li>
+      <li><b>Choix multiple :</b> quatre réponses, une seule est juste. Les phrases n'apparaissent qu'ici.</li>
+      <li>Un mot est <b>acquis</b> quand tu le sais bien. Ce que tu sais revient de moins en moins souvent.</li>
+      <li><b>Ton objectif :</b> 80 % des <b>mots essentiels</b> acquis. Ils passent en premier ; les <b>mots bonus</b> s'ouvrent quand l'objectif est atteint.</li>
+      <li>Ta progression est enregistrée <b>uniquement dans ce navigateur</b>. Utilise toujours le même, sans mode privé, et fais une <b>Sauvegarde</b> de temps en temps.</li>
+    </ul>
+    <button class="btn primary" data-close type="button">On y va</button>
+  </div>
+</div>
+
+<div class="sheet" id="saveSheet" hidden>
+  <div class="sheet-card">
+    <div class="row"><h2>Sauvegarde</h2><button class="x" data-close type="button" aria-label="Fermer">✕</button></div>
+    <p>Ta progression vit dans ce navigateur. Un <b>fichier de sauvegarde</b> la met à l'abri. Pour la récupérer, ici ou sur un autre appareil, ouvre ce fichier ci-dessous.</p>
+    <button class="btn primary" id="bkBtn" type="button">Enregistrer un fichier de sauvegarde</button>
+    <span class="lbl">Restaurer depuis un fichier</span>
+    <input type="file" id="bkFile" accept=".txt,.json,text/plain,application/json" style="font:inherit;font-size:.85rem">
+    <p class="status" id="saveStatus" role="status"></p>
+  </div>
+</div>
+
+<script>
+(function(){
+"use strict";
+var DECK = __DECK__;    /* id, lb, fr, note, cat. Progress is keyed by id: never change an existing id. */
+var AUDIO = __AUDIO__;  /* id -> clip URL, only while the recorded spelling matches */
+
+var KEY="margot-speak-v1", CODE="MARGOTSPEAK1:", DAY=864e5;
+var IV=[0,1,1,3,7,16,35];          /* days until a word comes back, by level 1..6 */
+var KNOWN=3;                       /* level from which a word counts as "acquis" */
+var TARGET_SEC=600;                /* length of one sitting */
+var IV_CORE=[0,1,1,2,3,5,7];       /* core words never wait more than a week */
+var GOAL=0.8;                      /* share of the core words to have "acquis" */
+
+var byId={}; DECK.forEach(function(c){ byId[c.id]=c; });
+var WORDS=DECK.filter(function(c){ return !c.p; });    /* learnt as cards, counted in the progress bars */
+var PHRASES=DECK.filter(function(c){ return c.p; });   /* sentences: multiple choice only */
+
+/* ---------- new-word order: core (numbers 1 in 3, basics 2 in 3), then bonus (newest sessions first) once the goal is reached ---------- */
+var QNUM=WORDS.filter(function(c){ return c.cat==="num"; });
+/* 0-20 come from the base deck, followed by tens, compounds, prices, clock times */
+QNUM.sort(function(a,b){ return numRank(a)-numRank(b); });
+function numRank(c){ var f=c.fr; if(/^\d+$/.test(f)) return +f; if(f.indexOf("€")>=0) return 1000; return 2000; }
+var QBASE=WORDS.filter(function(c){ return c.cat==="base"; });
+function isCore(c){ return c.cat==="base"||c.cat==="num"; }   /* core = basics + numbers; everything else is bonus */
+var CORE=WORDS.filter(isCore);
+var GOAL_N=Math.ceil(CORE.length*GOAL);
+var SORD=["s10","s9","s8","s7","s6","s5","s4","s3","s2","s1","s0"];
+var QSESS=WORDS.filter(function(c){ return !isCore(c); }).sort(function(a,b){ return SORD.indexOf(a.cat)-SORD.indexOf(b.cat); });
+
+/* ---------- storage (never wipes saved data) ---------- */
+function blank(){ return {v:1,snd:true,p:{},hist:[],pace:12,sit:null,newTurn:0,help:false,savedAt:0,goal:"",goalShown:false}; }
+function upgrade(o){ var d=blank(); if(!o||typeof o!=="object") return d; for(var k in d) if(o[k]===undefined) o[k]=d[k]; if(!o.p||typeof o.p!=="object") o.p={}; if(!Array.isArray(o.hist)) o.hist=[]; return o; }
+function load(){ try{ var r=localStorage.getItem(KEY); return r?JSON.parse(r):null; }catch(e){ return null; } }
+function idb(cb){ try{ var q=indexedDB.open("margot-speak",1); q.onupgradeneeded=function(){ q.result.createObjectStore("s"); }; q.onsuccess=function(){ cb(q.result); }; }catch(e){} }
+var raw=load(), S=upgrade(raw), idbReady=!!raw;
+function save(){ S.savedAt=Date.now(); try{ localStorage.setItem(KEY,JSON.stringify(S)); }catch(e){} if(idbReady){ var copy=JSON.parse(JSON.stringify(S)); idb(function(db){ try{ db.transaction("s","readwrite").objectStore("s").put(copy,"state"); }catch(e){} }); } }
+try{ if(navigator.storage&&navigator.storage.persist) navigator.storage.persist(); }catch(e){}
+
+/* ---------- helpers ---------- */
+var $=function(i){ return document.getElementById(i); };
+function esc(s){ return String(s).replace(/[&<>"]/g,function(m){ return {"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[m]; }); }
+function ymd(t){ var d=new Date(t||Date.now()); return d.getFullYear()+"-"+("0"+(d.getMonth()+1)).slice(-2)+"-"+("0"+d.getDate()).slice(-2); }
+function dayBefore(s){ var d=new Date(s+"T12:00:00"); d.setDate(d.getDate()-1); return ymd(d.getTime()); }
+function shuffle(a){ for(var i=a.length-1;i>0;i--){ var j=Math.floor(Math.random()*(i+1)),t=a[i];a[i]=a[j];a[j]=t; } return a; }
+function lvl(id){ return S.p[id]?S.p[id].b:0; }
+function knownCount(){ return WORDS.filter(function(c){ return lvl(c.id)>=KNOWN; }).length; }
+function counts(list){ var k=0,l=0; list.forEach(function(c){ var b=lvl(c.id); if(b>=KNOWN) k++; else if(b>0) l++; }); return {n:list.length,k:k,l:l}; }
+/* once reached, the goal stays reached: bonus words never lock again */
+function checkGoal(){ if(!S.goal&&counts(CORE).k>=GOAL_N) S.goal=ymd(); }
+function gap(id,b){ return (isCore(byId[id])?IV_CORE:IV)[b]*DAY; }
+function seenCount(){ return DECK.filter(function(c){ return S.p[c.id]; }).length; }
+function dueList(){ var lim=Date.now()+6*36e5; return WORDS.filter(function(c){ var x=S.p[c.id]; return x&&x.due<=lim; }); }
+var player=null;
+function say(id){ if(!AUDIO[id]) return; try{ if(player) player.pause(); player=new Audio(AUDIO[id]); player.play().catch(function(){}); }catch(_){} }
+function autoSay(id){ if(S.snd) say(id); }
+function spk(id){ return AUDIO[id]?'<button class="spk" type="button" data-say="'+esc(id)+'" aria-label="Écouter">🔊</button>':''; }
+function isDigits(s){ return /^[\d ,]+(€)?$/.test(s); }
+
+/* ---------- streak ---------- */
+function days(){ var d={}; S.hist.forEach(function(h){ if(h.full) d[h.d]=1; }); return d; }
+function streak(){ var d=days(), t=ymd(), n=0; if(!d[t]) t=dayBefore(t); while(d[t]){ n++; t=dayBefore(t); } return n; }
+function bestStreak(){ var d=days(), best=0; Object.keys(d).forEach(function(k){ if(d[dayBefore(k)]) return; var n=0,t=k; while(d[t]){ n++; var x=new Date(t+"T12:00:00"); x.setDate(x.getDate()+1); t=ymd(x.getTime()); } best=Math.max(best,n); }); return best; }
+
+/* ---------- sitting ---------- */
+function sittingSize(){ return Math.max(24,Math.min(72,Math.round(TARGET_SEC/S.pace/3)*3)); }
+function newSitting(){
+  var total=sittingSize(), due=dueList().length;
+  return {total:total, i:0, cap:Math.max(5,Math.min(15,Math.ceil((total-2*due)/3.5))), nNew:0, shown:{}, quizzed:{}, again:[], recent:[],
+          got:0, scored:0, pts:0, ms:0, known0:knownCount(), t:Date.now(), item:null};
+}
+/* record a sitting in the history; full = finished (counts for the streak) */
+function close(full){
+  var q=S.sit; if(!q) return null;
+  var h={d:ymd(q.last||q.t), t:q.last||q.t, n:q.i, score:q.scored?Math.round(q.got/q.scored*100):null, pts:q.pts, nw:q.nNew, sec:Math.round(q.ms/1000), known:knownCount(), full:full};
+  if(q.i>0) S.hist.push(h);
+  if(q.i>=15) S.pace=Math.max(6,Math.min(25,0.6*S.pace+0.4*(q.ms/1000/q.i)));
+  S.sit=null; save(); return h;
+}
+/* an unfinished sitting from an earlier day is closed; it counts if more than half was done */
+function expire(){ var q=S.sit; if(!q) return; if(q.i>=q.total) close(true); else if(ymd(q.last||q.t)!==ymd()) close(q.i>=q.total/2); }
+
+function takeNew(q){
+  var unseen=function(l){ for(var k=0;k<l.length;k++) if(!S.p[l[k].id]&&!q.shown[l[k].id]) return l[k]; return null; };
+  var order;
+  if(!S.goal) order= S.newTurn%3===0?[QNUM,QBASE] : [QBASE,QNUM];
+  else order= S.newTurn%2===0?[QSESS,QNUM,QBASE] : [QNUM,QBASE,QSESS];
+  for(var j=0;j<order.length;j++){ var c=unseen(order[j]); if(c){ S.newTurn++; return c; } }
+  return null;
+}
+function recentHas(q,id){ return q.recent.indexOf(id)>=0; }
+function pickLearn(q){
+  var k, c;
+  for(k=0;k<q.again.length;k++){ if(q.again[k].at<=q.i && !recentHas(q,q.again[k].id)){ c=byId[q.again.splice(k,1)[0].id]; if(c) return c; } }
+  var due=dueList().filter(function(c){ return !q.shown[c.id]; });
+  due.sort(function(a,b){ return (isCore(a)?0:1)-(isCore(b)?0:1) || (a.cat==="num"?0:1)-(b.cat==="num"?0:1) || S.p[a.id].due-S.p[b.id].due; });
+  var wantNew = q.nNew<q.cap && (!due.length || q.nNew <= Math.floor(q.i/q.total*q.cap));
+  if(wantNew){ c=takeNew(q); if(c){ q.nNew++; return c; } }
+  if(due.length) return due[0];
+  if(q.nNew<q.cap+6 && q.i<q.total*0.8 && !q.again.length){ c=takeNew(q); if(c){ q.nNew++; return c; } }
+  if(q.again.length){ for(k=0;k<q.again.length;k++) if(!recentHas(q,q.again[k].id)) return byId[q.again.splice(k,1)[0].id]; }
+  if(q.nNew<q.cap+6){ c=takeNew(q); if(c){ q.nNew++; return c; } }
+  /* nothing due, nothing new: weakest words, numbers first, least shown today */
+  var pool=WORDS.filter(function(c){ return S.p[c.id]&&!recentHas(q,c.id); });
+  shuffle(pool).sort(function(a,b){ return (q.shown[a.id]||0)-(q.shown[b.id]||0) || lvl(a.id)-lvl(b.id) || (a.cat==="num"?0:1)-(b.cat==="num"?0:1); });
+  return pool[0]||WORDS[0];
+}
+function pickQuiz(q){
+  var pool=shuffle(WORDS.filter(function(c){ return S.p[c.id]&&c.id!==q.recent[q.recent.length-1]; }));
+  function rank(c){ var today=q.shown[c.id]&&!q.quizzed[c.id]; if(today) return 0; if(q.quizzed[c.id]) return 3; return S.p[c.id].due<=Date.now()?1:2; }
+  pool.sort(function(a,b){ return rank(a)-rank(b) || lvl(a.id)-lvl(b.id); });
+  var top=pool.filter(function(c){ return rank(c)===rank(pool[0]); }).slice(0,6);
+  return top.length?top[Math.floor(Math.random()*top.length)]:null;
+}
+/* a sentence question: due ones first, then unseen ones; core sentences only until the goal is reached */
+function pickPhrase(q){
+  var pool=shuffle(PHRASES.filter(function(c){ return (S.goal||isCore(c))&&!q.shown[c.id]; })), now=Date.now();
+  return pool.filter(function(c){ return S.p[c.id]&&S.p[c.id].due<=now; })[0] || pool.filter(function(c){ return !S.p[c.id]; })[0] || pool[0] || null;
+}
+/* every third item is multiple choice: 2/3 cards, 1/3 multiple choice (every third of those is a sentence) */
+function nextItem(){
+  var q=S.sit, quiz=q.i%3===2, c=null;
+  if(quiz&&Math.floor(q.i/3)%3===2) c=pickPhrase(q);
+  if(quiz&&!c) c=pickQuiz(q);
+  if(quiz&&!c) quiz=false;
+  if(!quiz) c=pickLearn(q);
+  var b=lvl(c.id), fl;                       /* fl = French -> Luxembourgish (production) */
+  if(quiz) fl=b>=KNOWN; else fl = b>=KNOWN || (b===2&&Math.random()<0.5);
+  var item={id:c.id, quiz:quiz, fl:fl, fresh:!S.p[c.id], opts:null};
+  if(quiz) item.opts=options(c,fl);
+  q.item=item; q.shown[c.id]=(q.shown[c.id]||0)+1; if(quiz) q.quizzed[c.id]=1;
+  q.recent.push(c.id); if(q.recent.length>3) q.recent.shift();
+}
+function shape(c){ var f=c.fr; if(/^\d+$/.test(f)) return "n"; if(f.indexOf("Il est ")===0&&/\d h/.test(f)) return "h"; return !c.p?"w":(/\?$/.test(c.lb)?"q":"s"); }
+function options(c,fl){
+  var side=function(o){ return fl?o.lb:o.fr; }, sh=shape(c), taken={}, out=[c];
+  taken[side(c).toLowerCase()]=1;
+  function add(o){ if(!o||out.length>=4||o.id===c.id) return; if(o.fr.toLowerCase()===c.fr.toLowerCase()||o.lb.toLowerCase()===c.lb.toLowerCase()) return; var k=side(o).toLowerCase(); if(taken[k]) return; taken[k]=1; out.push(o); }
+  if(sh==="n"){   /* confusable numbers first: 16/60, 34/43 */
+    var n=+c.fr, m=[]; if(n>=13&&n<=19) m.push((n-10)*10); if(n>=30&&n<=90&&n%10===0) m.push(n/10+10); if(n>20&&n%10) m.push((n%10)*10+Math.floor(n/10));
+    m.forEach(function(v){ add(DECK.filter(function(o){ return o.fr===String(v); })[0]); });
+  }
+  var same=shuffle(DECK.filter(function(o){ return shape(o)===sh; }));
+  if(sh!=="n"&&sh!=="h") same.sort(function(a,b){ return (a.cat===c.cat?0:1)-(b.cat===c.cat?0:1) || (S.p[a.id]?0:1)-(S.p[b.id]?0:1); });
+  else if(sh==="n") same.sort(function(a,b){ return Math.abs(+a.fr-+c.fr)-Math.abs(+b.fr-+c.fr) + (Math.random()-0.5)*30; });
+  same.forEach(add); shuffle((c.p?PHRASES:WORDS).slice()).forEach(add);
+  return shuffle(out).map(function(o){ return o.id; });
+}
+/* g: 0 not yet, 1 almost, 2 knew it */
+function rate(item,g){
+  var q=S.sit, now=Date.now(), x=S.p[item.id], fresh=!x;
+  x=x||{b:0,due:0,ok:0,ko:0};
+  if(g===2){
+    if(fresh){ x.b=KNOWN; x.upd=ymd(); }
+    else if(x.upd!==ymd()){ x.b=Math.min(6,x.b+1); x.upd=ymd(); }   /* at most one level per day */
+    x.due=now+gap(item.id,x.b); x.ok++;
+    q.again=q.again.filter(function(a){ return a.id!==item.id; });
+  } else {
+    x.b= g===0 ? 1 : Math.max(1,Math.min(x.b,KNOWN-1));
+    x.due= g===0 ? now : now+DAY*0.7;
+    if(g===0) x.ko++; else x.ok++;
+    delete x.upd;
+    if(!byId[item.id].p && g===0 && !q.again.some(function(a){ return a.id===item.id; })) q.again.push({id:item.id, at:q.i+3+Math.floor(Math.random()*3)});
+    if(!byId[item.id].p && g===1 && fresh) q.again.push({id:item.id, at:q.i+6+Math.floor(Math.random()*5)});
+  }
+  x.t=now; S.p[item.id]=x; checkGoal();
+  /* a first look at a new word is a discovery: it earns points and does not lower the score */
+  if(!(item.fresh&&g<2)){ q.scored++; q.got+= g===2?1:(g===1?0.5:0); }
+  q.pts+= g===2?10:(g===1?6:(item.fresh?4:2));
+}
+function done(q){ return q.i>=q.total || (q.ms>TARGET_SEC*1250 && q.i>=24); }
+function proceed(){
+  if(done(S.sit)){ renderEnd(close(true)); return; }
+  nextItem(); save(); renderItem();
+}
+
+/* ---------- charts ---------- */
+function chartScore(){
+  var l=S.hist.filter(function(h){ return h.score!==null; }).slice(-12);
+  if(!l.length) return '<p class="cue">Ton premier score apparaîtra ici après ta première séance.</p>';
+  var W=320,H=130,bw=Math.min(30,(W-10)/Math.max(l.length,8)-6), best=Math.max.apply(null,l.map(function(h){ return h.score; }));
+  var s='<svg class="chart" viewBox="0 0 '+W+' '+H+'" role="img" aria-label="Score par séance"><line class="base" x1="0" x2="'+W+'" y1="110" y2="110"/>';
+  l.forEach(function(h,i){ var x=8+i*((W-10)/Math.max(l.length,8)), hh=Math.max(3,h.score*0.88), y=110-hh;
+    s+='<rect class="'+(h.score===best?"best":"")+'" x="'+x+'" y="'+y+'" width="'+bw+'" height="'+hh+'" rx="5"><title>'+h.d+' : '+h.score+' %</title></rect>';
+    s+='<text class="v" text-anchor="middle" x="'+(x+bw/2)+'" y="'+(y-4)+'">'+h.score+'</text>';
+    s+='<text text-anchor="middle" x="'+(x+bw/2)+'" y="124">'+(+h.d.slice(8))+"."+(+h.d.slice(5,7))+'</text>'; });
+  return s+'</svg>';
+}
+function chartKnown(){
+  var map={}, order=[]; S.hist.forEach(function(h){ if(!(h.d in map)) order.push(h.d); map[h.d]=h.known; });
+  var l=order.slice(-20).map(function(d){ return {d:d,v:map[d]}; });
+  if(!l.length) return '<p class="cue">Ta courbe commence avec ta première séance.</p>';
+  l.unshift({d:"",v:l.length===order.length?0:map[order[order.length-l.length-1]]});
+  var W=320,H=120,max=Math.max(10,Math.max.apply(null,l.map(function(p){ return p.v; }))*1.15);
+  var pts=l.map(function(p,i){ return [10+i*(W-50)/(l.length-1), 100-p.v/max*85]; });
+  var line=pts.map(function(p,i){ return (i?"L":"M")+p[0].toFixed(1)+" "+p[1].toFixed(1); }).join("");
+  var e=pts[pts.length-1], v=l[l.length-1].v;
+  return '<svg class="chart" viewBox="0 0 '+W+' '+H+'" role="img" aria-label="Mots acquis : '+v+'"><path class="area" d="'+line+'L'+e[0]+' 100L10 100Z"/><path class="ln" d="'+line+'"/><circle cx="'+e[0]+'" cy="'+e[1]+'" r="4.5"/><text class="v" x="'+(e[0]+9)+'" y="'+(e[1]+4)+'">'+v+'</text><line class="base" x1="0" x2="'+W+'" y1="100" y2="100"/><text x="10" y="114">début</text><text text-anchor="end" x="'+e[0]+'" y="114">'+(+l[l.length-1].d.slice(8))+"."+(+l[l.length-1].d.slice(5,7))+'</text></svg>';
+}
+function weekRow(){
+  var d=days(), now=new Date(), mon=new Date(now); mon.setHours(12,0,0,0); mon.setDate(now.getDate()-((now.getDay()+6)%7));
+  return '<div class="week">'+["lu","ma","me","je","ve","sa","di"].map(function(n,i){ var x=new Date(mon); x.setDate(mon.getDate()+i); var k=ymd(x.getTime());
+    return '<div class="'+(d[k]?"on":"")+(k===ymd()?" today":"")+'">'+n+'<i>'+(d[k]?"✓":"")+'</i></div>'; }).join("")+'</div>';
+}
+function streakBox(){
+  var n=streak(), today=days()[ymd()], best=bestStreak();
+  var title= n ? n+(n>1?" jours d'affilée":" jour d'affilée") : "Allume ta flamme";
+  var sub= today ? "Fait aujourd'hui ✓" : (n?"Une séance aujourd'hui pour la garder.":"Une séance par jour.");
+  if(best>n) sub+=" Record : "+best+" j.";
+  return '<div class="streak"><span class="fire'+(n?"":" cold")+'" aria-hidden="true">🔥</span><div><b>'+title+'</b><span>'+sub+'</span></div></div>'+weekRow();
+}
+function goalBar(c,mark){
+  var k=c.k/c.n*100, l=c.l/c.n*100;
+  return '<div class="gbar" role="img" aria-label="'+c.k+' acquis sur '+c.n+'"><div class="t"><i class="k" style="width:'+k+'%"></i><i class="l" style="width:'+l+'%"></i></div>'+
+    (mark?'<span class="mark" style="left:'+mark+'%"></span><span class="mlbl" style="left:'+mark+'%">🎯 '+mark+' %</span>':'')+'</div>';
+}
+function goalBlock(){
+  var c=counts(CORE), b=counts(QSESS), nk=counts(QNUM).k, pct=Math.floor(c.k/c.n*100), left=Math.max(0,GOAL_N-c.k);
+  var msg= S.goal ? (left?"Objectif atteint ! Encore "+left+" à revoir.":"Objectif atteint ! 🎉") : "Encore <b>"+left+"</b> mots pour l'objectif";
+  return '<div class="panel goal"><h3>Mots essentiels <small>'+c.k+' acquis sur '+c.n+'</small></h3>'+
+    '<div class="line"><span class="pct">'+pct+' %</span><span>'+msg+'</span></div>'+goalBar(c,Math.round(GOAL*100))+
+    '<div class="legend"><span><i></i>acquis</span><span><i class="l"></i>en cours ('+c.l+')</span><span>dont nombres : '+nk+'/'+QNUM.length+'</span></div>'+
+    '<div class="bonus'+(S.goal?'':' locked')+'"><h4>'+(S.goal?'⭐ Mots bonus':'🔒 Mots bonus')+' <small>'+(S.goal?b.k+' acquis sur '+b.n:'à '+Math.round(GOAL*100)+' % des essentiels')+'</small></h4>'+goalBar(b)+'</div></div>';
+}
+function curveBlock(){ return '<div class="panel"><h3>Ta courbe <small>'+knownCount()+' mots acquis</small></h3>'+chartKnown()+'</div>'; }
+function scoreBlock(){ var tot=S.hist.reduce(function(a,h){ return a+h.pts; },0); return '<div class="panel"><h3>Score par séance <small>'+(tot?tot+" points au total":"en %")+'</small></h3>'+chartScore()+'</div>'; }
+
+/* ---------- screens ---------- */
+var view="home", flipped=false, answered=false, shownAt=0;
+function chrome(){ $("sndBtn").textContent=S.snd?"🔊 Son auto":"🔇 Son coupé"; $("sndBtn").classList.toggle("on",S.snd); $("count").textContent=WORDS.length+" mots · "+PHRASES.length+" phrases"; }
+function renderHome(){
+  view="home"; expire(); chrome();
+  var q=S.sit, doneToday=days()[ymd()];
+  var label= q&&q.i>0 ? "Continuer ma séance" : (doneToday?"Encore une séance":"Commencer ma séance");
+  var sub= q&&q.i>0 ? q.i+" sur "+q.total+" déjà faits" : "environ 10 minutes";
+  $("main").innerHTML='<div class="hero">'+streakBox()+'<button class="go" id="start" type="button">'+label+'<small>'+sub+'</small></button></div>'+goalBlock()+scoreBlock()+curveBlock();
+}
+function start(){ expire(); if(!S.sit) S.sit=newSitting(); if(!S.sit.item) nextItem(); save(); renderItem(); }
+function sessionBar(){
+  var q=S.sit, left=Math.max(1,Math.round((q.total-q.i)*(q.i>=6?Math.min(25,q.ms/1000/q.i):S.pace)/60));
+  return '<div class="sess"><button class="x" id="quit" type="button" aria-label="Pause">✕</button><div class="track"><i style="width:'+Math.round(q.i/q.total*100)+'%"></i></div><span>'+(q.i+1)+'/'+q.total+' · ~'+left+' min</span></div>';
+}
+function face(text,cls){ return '<div class="word'+(isDigits(text)?" digits":"")+(cls||"")+'">'+esc(text)+'</div>'; }
+function renderItem(){
+  view="item"; flipped=false; answered=false; shownAt=Date.now(); chrome();
+  var q=S.sit, it=q.item, c=byId[it.id];
+  if(!c){ nextItem(); it=q.item; c=byId[it.id]; }
+  var front=it.fl?c.fr:c.lb, back=it.fl?c.lb:c.fr;
+  var pill= it.fresh?'<span class="pill l new">Nouveau</span>':(c.cat==="num"?'<span class="pill l">Zuelen</span>':'');
+  if(it.quiz){
+    $("main").innerHTML=sessionBar()+
+      '<div class="prompt"><span class="pill r">'+(c.p?"Phrase":"Choix multiple")+'</span><div class="lang" style="margin-top:22px">'+(it.fl?"Comment on le dit ?":"Ça veut dire quoi ?")+'</div>'+face(front)+(it.fl?'':spk(c.id))+'</div>'+
+      '<div class="opts" id="opts">'+it.opts.map(function(id){ var o=byId[id], t=it.fl?o.lb:o.fr; return '<button class="opt'+(isDigits(t)?" digits":"")+'" type="button" data-o="'+esc(id)+'">'+esc(t)+'</button>'; }).join("")+'</div>';
+    if(!it.fl) autoSay(c.id);
+  } else {
+    var note=c.note?'<div class="note">'+esc(c.note)+'</div>':'';
+    $("main").innerHTML=sessionBar()+
+      '<div class="card" id="card" role="button" tabindex="0" aria-label="Retourner la carte"><div class="inner">'+
+        '<div class="face">'+pill+'<div class="lang">'+(it.fl?"Français":"Lëtzebuergesch")+'</div>'+face(front)+(it.fl?'':spk(c.id))+'<div class="cue">'+(it.fl?"Dis-le en luxembourgeois, à voix haute.":(it.fresh?"Répète à voix haute, puis retourne la carte.":"Répète, puis dis ce que ça veut dire."))+'</div></div>'+
+        '<div class="face back">'+pill+'<div class="lang">'+(it.fl?"Lëtzebuergesch":"Français")+'</div>'+face(back)+(it.fl?spk(c.id):'')+note+'<div class="echo">'+esc(front)+'</div>'+(it.fl?'<div class="cue">Redis-le une fois.</div>':'')+'</div>'+
+      '</div></div>'+
+      '<button class="reveal" id="reveal" type="button">Voir la réponse</button>'+
+      '<div class="rate off" id="rate"><button class="a" data-g="0" type="button">Pas encore<small>revient vite</small></button><button class="h" data-g="1" type="button">Presque<small>bientôt</small></button><button class="g" data-g="2" type="button">Je sais<small>+10</small></button></div>';
+    var back_=document.querySelector(".face.back .spk"); if(back_) back_.tabIndex=-1;
+    if(!it.fl) autoSay(c.id);
+  }
+  window.scrollTo(0,0);
+}
+function tick(){ var q=S.sit; q.ms+=Math.min(45000,Date.now()-shownAt); shownAt=Date.now(); q.last=Date.now(); }
+function flip(){ if(flipped||!S.sit||!S.sit.item||S.sit.item.quiz) return; flipped=true; $("card").classList.add("flip"); $("reveal").hidden=true; $("rate").classList.remove("off"); if(S.sit.item.fl) autoSay(S.sit.item.id); }
+/* grade at once, so that closing the page afterwards cannot repeat the same item */
+function record(g){ tick(); rate(S.sit.item,g); S.sit.i++; S.sit.item=null; save(); }
+function grade(g){ if(view!=="item"||!flipped) return; flipped=false; record(g); proceed(); }
+function answer(btn){
+  if(answered) return; answered=true;
+  var it=S.sit.item, ok=btn.dataset.o===it.id;
+  Array.prototype.forEach.call($("opts").children,function(b){ b.disabled=true; if(b.dataset.o===it.id) b.classList.add("ok"); });
+  if(!ok) btn.classList.add("ko");
+  if(it.fl||!ok) autoSay(it.id);
+  record(ok?2:0);
+  var nx=document.createElement("button"); nx.className="reveal cont"; nx.type="button"; nx.id="nextQ"; nx.textContent=ok?"Juste ! Continuer":"Continuer (ce mot reviendra)";
+  $("main").appendChild(nx); if(it.fl&&AUDIO[it.id]) $("opts").insertAdjacentHTML("afterend",spk(it.id)); nx.focus();
+}
+function renderEnd(h){
+  view="end"; chrome();
+  var prev=S.hist.slice(0,-1), rec="";
+  var bp=Math.max.apply(null,[0].concat(prev.map(function(x){ return x.pts; }))), bs=Math.max.apply(null,[0].concat(prev.map(function(x){ return x.score||0; })));
+  if(prev.length&&h.score>bs) rec="Nouveau record de score !"; else if(prev.length&&h.pts>bp) rec="Nouveau record de points !";
+  var msg=h.score===null?"Beau début !":h.score>=85?"Super !":h.score>=65?"Bien joué !":"Chaque séance compte.";
+  var kn=h.known, prevKnown=prev.length?prev[prev.length-1].known:0, gain=Math.max(0,kn-prevKnown);
+  if(S.goal&&!S.goalShown){ rec="Objectif atteint : les mots bonus sont débloqués !"; S.goalShown=true; save(); }
+  $("main").innerHTML='<div class="hero"><div class="bravo"><h2>'+msg+'</h2>'+(h.score===null?'':'<div class="big">'+h.score+' %</div>')+(rec?'<span class="record">🏆 '+rec+'</span>':'')+'</div>'+
+    '<div class="stats three"><div class="stat known"><b>+'+h.pts+'</b><span>Points</span></div><div class="stat"><b>'+h.nw+'</b><span>Nouveaux</span></div><div class="stat known"><b>+'+gain+'</b><span>Acquis</span></div></div>'+
+    streakBox()+'<button class="go" id="home" type="button">Terminé<small>'+Math.max(1,Math.round(h.sec/60))+' min · '+h.n+' réponses</small></button></div>'+goalBlock()+scoreBlock()+curveBlock();
+  window.scrollTo(0,0);
+}
+
+/* ---------- events ---------- */
+document.addEventListener("click",function(e){
+  var t=e.target.closest("button,#card"); if(!t){ if(e.target.classList.contains("sheet")) e.target.hidden=true; return; }
+  if(t.dataset.say){ say(t.dataset.say); return; }
+  if(t.id==="sndBtn"){ S.snd=!S.snd; save(); chrome(); return; }
+  if(t.id==="start"){ start(); return; }
+  if(t.id==="home"){ renderHome(); return; }
+  if(t.id==="quit"){ if(S.sit&&done(S.sit)) renderEnd(close(true)); else renderHome(); return; }
+  if(t.id==="card"||t.id==="reveal"){ flip(); return; }
+  if(t.dataset.g!==undefined){ grade(+t.dataset.g); return; }
+  if(t.dataset.o){ answer(t); return; }
+  if(t.id==="nextQ"){ proceed(); return; }
+  if(t.id==="helpBtn"){ $("helpSheet").hidden=false; return; }
+  if(t.id==="saveBtn"){ $("saveStatus").textContent=""; $("saveSheet").hidden=false; return; }
+  if(t.hasAttribute("data-close")){ t.closest(".sheet").hidden=true; S.help=true; save(); return; }
+  if(t.id==="bkBtn"){ doBackup(); }
+});
+document.addEventListener("keydown",function(e){
+  if(view!=="item"||document.querySelector(".sheet:not([hidden])")||!S.sit||!S.sit.item||S.sit.item.quiz) return;
+  if((e.key===" "||e.key==="Enter")&&!flipped){ e.preventDefault(); flip(); }
+  else if(flipped&&(e.key==="1"||e.key==="2"||e.key==="3")) grade(+e.key-1);
+});
+
+/* ---------- backup ---------- */
+function doBackup(){
+  var code=CODE+btoa(unescape(encodeURIComponent(JSON.stringify({p:S.p,hist:S.hist,pace:S.pace,newTurn:S.newTurn,goal:S.goal,goalShown:S.goalShown}))));
+  var a=document.createElement("a"); a.href=URL.createObjectURL(new Blob([code],{type:"text/plain"})); a.download="margot-sauvegarde-"+ymd()+".txt";
+  document.body.appendChild(a); a.click(); setTimeout(function(){ URL.revokeObjectURL(a.href); a.remove(); },1000);
+  $("saveStatus").textContent="Fichier enregistré. Garde-le bien !";
+}
+$("bkFile").addEventListener("change",function(){
+  var f=this.files&&this.files[0]; if(!f) return;
+  var r=new FileReader(); r.onload=function(){
+    try{ var s=String(r.result).trim(); if(s.indexOf(CODE)!==0) throw 0;
+      var d=JSON.parse(decodeURIComponent(escape(atob(s.slice(CODE.length))))); if(!d||typeof d.p!=="object") throw 0;
+      Object.keys(d.p).forEach(function(id){ var a=S.p[id], b=d.p[id]; if(!a||(b.t||0)>(a.t||0)) S.p[id]=b; });
+      var have={}; S.hist.forEach(function(h){ have[h.t]=1; }); (d.hist||[]).forEach(function(h){ if(!have[h.t]) S.hist.push(h); }); S.hist.sort(function(a,b){ return a.t-b.t; });
+      if(d.pace) S.pace=d.pace; if((d.newTurn||0)>S.newTurn) S.newTurn=d.newTurn;
+      if(d.goal&&!S.goal){ S.goal=d.goal; S.goalShown=!!d.goalShown; } checkGoal();
+      S.sit=null; save(); renderHome(); $("saveStatus").textContent="Progression restaurée.";
+    }catch(_){ $("saveStatus").textContent="Ce fichier n'est pas une sauvegarde valide."; }
+  };
+  r.readAsText(f); this.value="";
+});
+
+renderHome();
+if(!S.help&&!raw) $("helpSheet").hidden=false;
+if(!raw){ idb(function(db){ try{ var q=db.transaction("s").objectStore("s").get("state"); q.onsuccess=function(){ var o=q.result; idbReady=true; if(o&&o.p&&Object.keys(o.p).length&&!seenCount()){ S=upgrade(o); $("helpSheet").hidden=true; save(); renderHome(); } else save(); }; }catch(e){ idbReady=true; } }); }
+})();
+</script>
