@@ -7,6 +7,18 @@
   "lb": "Äddi!",
   "t": 1793804722944
  },
+ "aen": {
+  "lb": "d'Aen",
+  "t": 1798635701169
+ },
+ "aeppel": {
+  "lb": "Äppel",
+  "t": 1798635375960
+ },
+ "al": {
+  "lb": "al",
+  "t": 1798635507979
+ },
  "an-der-woch": {
   "lb": "an der Woch",
   "t": 1795000685905
@@ -19,13 +31,33 @@
   "lb": "An Iech?",
   "t": 1793804722944
  },
+ "apdikt": {
+  "lb": "d'Apdikt",
+  "t": 1798635370658
+ },
  "awar": {
   "lb": "Awar!",
   "t": 1793804722944
  },
+ "baart": {
+  "lb": "e Baart",
+  "t": 1798635705918
+ },
+ "baeckerei": {
+  "lb": "d'Bäckerei",
+  "t": 1798635363458
+ },
+ "banann": {
+  "lb": "eng Banann",
+  "t": 1798635382860
+ },
  "beier": {
   "lb": "de Béier",
   "t": 1793804722944
+ },
+ "belleg": {
+  "lb": "bëlleg",
+  "t": 1798635522949
  },
  "belsch": {
   "lb": "d'Belsch",
@@ -51,13 +83,25 @@
   "lb": "Bis Sonndes!",
   "t": 1795000455105
  },
+ "blo": {
+  "lb": "blo",
+  "t": 1798635550920
+ },
  "bomi": {
   "lb": "d'Bomi",
   "t": 1793804722944
  },
  "bopi": {
-  "lb": "de Bopi",
-  "t": 1793804722944
+  "lb": "de Bopa",
+  "t": 1798635803603
+ },
+ "brell": {
+  "lb": "e Brëll",
+  "t": 1798635703268
+ },
+ "brong": {
+  "lb": "brong",
+  "t": 1798635564423
  },
  "brout": {
   "lb": "d'Brout",
@@ -71,6 +115,18 @@
   "lb": "de Café",
   "t": 1795000733231
  },
+ "chreschtmaart": {
+  "lb": "de Chrëschtmaart",
+  "t": 1798635427267
+ },
+ "croissant": {
+  "lb": "e Croissant",
+  "t": 1798635816689
+ },
+ "d-gare-ass-riichtaus": {
+  "lb": "D'Gare ass riichtaus.",
+  "t": 1798635477925
+ },
  "dag": {
   "lb": "den Dag",
   "t": 1793804722944
@@ -83,17 +139,41 @@
   "lb": "Däitschland",
   "t": 1793804722944
  },
+ "dat-ass-de-sam": {
+  "lb": "Dat ass de Sam. Hien ass mäi Brudder.",
+  "t": 1798635771311
+ },
+ "dat-ass-meng-mamm": {
+  "lb": "Dat ass meng Mamm.",
+  "t": 1798635766294
+ },
  "dat-geet-leider-net": {
   "lb": "Nee, dat geet leider net.",
   "t": 1795000528586
+ },
+ "dat-kascht-2-euro": {
+  "lb": "Dat kascht 2 Euro.",
+  "t": 1798635397512
  },
  "dat-klengt-gutt": {
   "lb": "Dat kléngt gutt.",
   "t": 1795000549539
  },
+ "de-cafe-ass-riets": {
+  "lb": "De Café ass riets.",
+  "t": 1798635473056
+ },
  "de-weekend-kachen-ech-gaer": {
   "lb": "De Weekend kachen ech gär.",
   "t": 1795000706743
+ },
+ "deier": {
+  "lb": "deier",
+  "t": 1798635520100
+ },
+ "den-auto-ass-rout": {
+  "lb": "Den Auto ass rout.",
+  "t": 1798635574341
  },
  "denschdeg": {
   "lb": "Dënschdeg",
@@ -139,6 +219,10 @@
   "lb": "Ech erwächen.",
   "t": 1795000556425
  },
+ "ech-gi-gaer-op-de-chreschtmaart": {
+  "lb": "Ech gi gär op de Chrëschtmaart.",
+  "t": 1798635495294
+ },
  "ech-ginn-an-d-bett": {
   "lb": "Ech ginn an d'Bett.",
   "t": 1795000615135
@@ -151,6 +235,14 @@
   "lb": "Ech ginn op d'Uni.",
   "t": 1795000589979
  },
+ "ech-haett-gaer-e-brout": {
+  "lb": "Ech hätt gär e Brout, wann ech gelift.",
+  "t": 1798635393612
+ },
+ "ech-haett-gaer-kaffi-kuch": {
+  "lb": "Ech hätt gär e Kaffi an e Stéck Kuch, wann ech gelift.",
+  "t": 1798635824556
+ },
  "ech-hatt-gar": {
   "lb": "Ech hätt gär …",
   "t": 1793804722944
@@ -162,6 +254,14 @@
  "ech-hu-leiwer-wei": {
   "lb": "Ech hu(nn) … léiwer wéi …",
   "t": 1795000643451
+ },
+ "ech-hunn-dech-gaer": {
+  "lb": "Ech hunn dech gär.",
+  "t": 1798635794384
+ },
+ "ech-hunn-gaer": {
+  "lb": "Ech hunn … gär.",
+  "t": 1798635791117
  },
  "ech-iessen-eppes": {
   "lb": "Ech iessen eppes.",
@@ -231,6 +331,10 @@
   "lb": "eent",
   "t": 1793804722944
  },
+ "ellen": {
+  "lb": "ellen",
+  "t": 1798635539951
+ },
  "elo": {
   "lb": "elo",
   "t": 1793804722944
@@ -243,6 +347,10 @@
   "lb": "ëmmer",
   "t": 1795000688789
  },
+ "en-moment": {
+  "lb": "E Moment, wann ech gelift.",
+  "t": 1798635354759
+ },
  "eng-fro": {
   "lb": "Ech hunn eng Fro.",
   "t": 1793804722944
@@ -254,6 +362,14 @@
  "entschellegt": {
   "lb": "Entschëllegt!",
   "t": 1793804722944
+ },
+ "entschellegt-wou-ass": {
+  "lb": "Entschëllegt, wou ass …?",
+  "t": 1798635464490
+ },
+ "et-ass-blo-a-kleng": {
+  "lb": "Et ass blo a kleng.",
+  "t": 1798635737207
  },
  "et-freet-mech": {
   "lb": "Et freet mech!",
@@ -283,6 +399,10 @@
   "lb": "Firwat?",
   "t": 1793804722944
  },
+ "flasch-waasser": {
+  "lb": "eng Fläsch Waasser",
+  "t": 1798635388944
+ },
  "fofzeng": {
   "lb": "fofzéng",
   "t": 1793804722944
@@ -307,6 +427,10 @@
   "lb": "de Frënd / d'Frëndin",
   "t": 1793804722944
  },
+ "frendlech": {
+  "lb": "frëndlech",
+  "t": 1798635577041
+ },
  "gaeren": {
   "lb": "Gären!",
   "t": 1795000543355
@@ -315,9 +439,25 @@
   "lb": "Ganz gutt!",
   "t": 1793804722944
  },
+ "gare": {
+  "lb": "d'Gare",
+  "t": 1798635400199
+ },
+ "gei-riichtaus": {
+  "lb": "Géi riichtaus!",
+  "t": 1798635486710
+ },
+ "gemittlech": {
+  "lb": "gemittlech",
+  "t": 1798635685814
+ },
  "geschter": {
   "lb": "gëschter",
   "t": 1793804722944
+ },
+ "geschwester": {
+  "lb": "d'Geschwëster",
+  "t": 1798635745542
  },
  "gi-mir-an-de-park": {
   "lb": "Gi(nn) mir an de Park?",
@@ -331,13 +471,37 @@
   "lb": "Gi(nn) mir eppes iessen?",
   "t": 1795000776537
  },
+ "giel": {
+  "lb": "giel",
+  "t": 1798635556320
+ },
  "glaichfalls": {
   "lb": "Gläichfalls!",
   "t": 1793804722944
  },
+ "glas-waasser": {
+  "lb": "e Glas Waasser",
+  "t": 1798635809136
+ },
  "goen": {
   "lb": "goen",
   "t": 1793804722944
+ },
+ "greng": {
+  "lb": "gréng",
+  "t": 1798635553638
+ },
+ "gro": {
+  "lb": "gro",
+  "t": 1798635567056
+ },
+ "grouss": {
+  "lb": "grouss",
+  "t": 1798635498596
+ },
+ "grousselteren": {
+  "lb": "d'Grousselteren",
+  "t": 1798635748459
  },
  "gudde-metteg": {
   "lb": "Gudde Mëtteg!",
@@ -355,6 +519,14 @@
   "lb": "Gudden Owend!",
   "t": 1793804722944
  },
+ "gutt": {
+  "lb": "gutt",
+  "t": 1798635513948
+ },
+ "gutt-gemaach": {
+  "lb": "Gutt gemaach!",
+  "t": 1798635359125
+ },
  "gutt-nuecht": {
   "lb": "Gutt Nuecht!",
   "t": 1793804722944
@@ -363,9 +535,33 @@
   "lb": "haut",
   "t": 1793804722944
  },
+ "hei-do": {
+  "lb": "hei / do",
+  "t": 1798635454872
+ },
+ "hei-weg": {
+  "lb": "Hei, wann ech gelift.",
+  "t": 1798635835577
+ },
  "heiansdo": {
   "lb": "heiansdo",
   "t": 1795000694740
+ },
+ "hien-ass-grouss-frendlech": {
+  "lb": "Hien ass grouss a frëndlech.",
+  "t": 1798635725406
+ },
+ "hoer": {
+  "lb": "d'Hoer",
+  "t": 1798635693766
+ },
+ "hond": {
+  "lb": "den Hond",
+  "t": 1798635708121
+ },
+ "hues-du-geschwester": {
+  "lb": "Hues du Geschwëster?",
+  "t": 1798635774278
  },
  "hues-du-kanner": {
   "lb": "Hues du Kanner?",
@@ -395,6 +591,14 @@
   "lb": "jo",
   "t": 1793804722944
  },
+ "jo-dat-stemmt": {
+  "lb": "Jo, dat stëmmt!",
+  "t": 1798635740158
+ },
+ "jo-ech-hunn-e-brudder": {
+  "lb": "Jo, ech hunn e Brudder.",
+  "t": 1798635777645
+ },
  "jo-ech-hunn-zait": {
   "lb": "Jo, ech hunn Zäit.",
   "t": 1795000499536
@@ -403,9 +607,21 @@
   "lb": "Jo, gär!",
   "t": 1793804722944
  },
+ "jo-weg": {
+  "lb": "Jo, wann ech gelift.",
+  "t": 1798635829823
+ },
  "jong": {
   "lb": "de Jong",
   "t": 1793804722944
+ },
+ "jonk": {
+  "lb": "jonk",
+  "t": 1798635691545
+ },
+ "jugurt": {
+  "lb": "e Jugurt",
+  "t": 1798635385728
  },
  "kafen": {
   "lb": "kafen",
@@ -415,6 +631,10 @@
   "lb": "de Kaffi",
   "t": 1793804722944
  },
+ "kal": {
+  "lb": "kal",
+  "t": 1798635534284
+ },
  "kand": {
   "lb": "d'Kand",
   "t": 1793804722944
@@ -423,9 +643,17 @@
   "lb": "d'Kanner",
   "t": 1793804722944
  },
+ "kanns-du-dat-widderhuelen": {
+  "lb": "Kanns du dat widderhuelen?",
+  "t": 1798635351073
+ },
  "kee-problem": {
   "lb": "Kee Problem!",
   "t": 1793804722944
+ },
+ "keis": {
+  "lb": "de Kéis",
+  "t": 1798635380094
  },
  "keng-ursaach": {
   "lb": "Keng Ursaach!",
@@ -434,6 +662,14 @@
  "kino": {
   "lb": "de Kino",
   "t": 1795000736431
+ },
+ "kleng": {
+  "lb": "kleng",
+  "t": 1798635504379
+ },
+ "kolleg": {
+  "lb": "e Kolleeg / eng Kollegin",
+  "t": 1798635757626
  },
  "kommen": {
   "lb": "kommen",
@@ -447,13 +683,33 @@
   "lb": "kucken",
   "t": 1793804722944
  },
+ "kuerz-hoer": {
+  "lb": "kuerz Hoer",
+  "t": 1798635698935
+ },
+ "laang-hoer": {
+  "lb": "laang Hoer",
+  "t": 1798635696252
+ },
  "leieren": {
   "lb": "léieren",
   "t": 1793804722944
  },
+ "leif": {
+  "lb": "léif",
+  "t": 1798635679181
+ },
  "leiwer-net": {
   "lb": "Léiwer net.",
   "t": 1795000537086
+ },
+ "lenks": {
+  "lb": "lénks",
+  "t": 1798635448102
+ },
+ "leschteg": {
+  "lb": "lëschteg",
+  "t": 1798635689399
  },
  "letzebuerg": {
   "lb": "Lëtzebuerg",
@@ -466,6 +722,18 @@
  "liesen": {
   "lb": "liesen",
   "t": 1793804722944
+ },
+ "lieweg": {
+  "lb": "lieweg",
+  "t": 1798635683565
+ },
+ "liicht": {
+  "lb": "liicht",
+  "t": 1798635542619
+ },
+ "lues": {
+  "lb": "lues",
+  "t": 1798635528835
  },
  "maachen": {
   "lb": "maachen",
@@ -511,6 +779,10 @@
   "lb": "Merci a bis déi nächst Kéier!",
   "t": 1795000481313
  },
+ "merci-a-bis-geschwenn": {
+  "lb": "Merci a bis geschwënn!",
+  "t": 1798635305450
+ },
  "merci-villmools": {
   "lb": "Merci villmools!",
   "t": 1793804722944
@@ -543,6 +815,10 @@
   "lb": "Mir huelen de Bus.",
   "t": 1795000750300
  },
+ "mir-huelen-den-tram": {
+  "lb": "Mir huelen den Tram.",
+  "t": 1798635459439
+ },
  "moien": {
   "lb": "Moien!",
   "t": 1793804722944
@@ -550,6 +826,10 @@
  "moies": {
   "lb": "moies",
   "t": 1793804722944
+ },
+ "monni": {
+  "lb": "de Monni",
+  "t": 1798635753411
  },
  "muer": {
   "lb": "muer",
@@ -559,9 +839,17 @@
   "lb": "de Musée",
   "t": 1795000742499
  },
+ "musek": {
+  "lb": "d'Musek",
+  "t": 1798635763008
+ },
  "nach-eng-keier": {
   "lb": "Nach eng Kéier, wann ech gelift.",
   "t": 1793804722944
+ },
+ "nach-eppes": {
+  "lb": "Nach eppes?",
+  "t": 1798635827224
  },
  "nee": {
   "lb": "nee",
@@ -571,9 +859,17 @@
   "lb": "Nee, ech hu(nn) keng Zäit.",
   "t": 1795000506352
  },
+ "nee-keng-geschwester": {
+  "lb": "Nee, ech hu(nn) keng Geschwëster.",
+  "t": 1798635781697
+ },
  "nee-merci": {
   "lb": "Nee, merci.",
   "t": 1793804722944
+ },
+ "nei": {
+  "lb": "nei",
+  "t": 1798635511331
  },
  "neng": {
   "lb": "néng",
@@ -607,6 +903,10 @@
   "lb": "oft",
   "t": 1795000691456
  },
+ "orangejus": {
+  "lb": "Orangëjus",
+  "t": 1798635806306
+ },
  "ouni-zocker": {
   "lb": "ouni Zocker",
   "t": 1793804722944
@@ -623,6 +923,10 @@
   "lb": "de Park",
   "t": 1795000739331
  },
+ "persoun": {
+  "lb": "eng Persoun",
+  "t": 1798635760273
+ },
  "portugal": {
   "lb": "Portugal",
   "t": 1793804722944
@@ -630,6 +934,10 @@
  "portugisesch": {
   "lb": "Portugisesch",
   "t": 1793804722944
+ },
+ "post": {
+  "lb": "d'Post",
+  "t": 1798635373527
  },
  "prost": {
   "lb": "Prost!",
@@ -643,9 +951,33 @@
   "lb": "reesen",
   "t": 1795000789770
  },
+ "restaurant": {
+  "lb": "de Restaurant",
+  "t": 1798635419699
+ },
  "richteg": {
   "lb": "richteg",
   "t": 1793804722944
+ },
+ "riets": {
+  "lb": "riets",
+  "t": 1798635450854
+ },
+ "riichtaus": {
+  "lb": "riichtaus",
+  "t": 1798635445302
+ },
+ "riichtaus-dann-lenks": {
+  "lb": "Riichtaus, da lénks.",
+  "t": 1798635482826
+ },
+ "roueg": {
+  "lb": "roueg",
+  "t": 1798635681514
+ },
+ "rout": {
+  "lb": "rout",
+  "t": 1798635548202
  },
  "salut": {
   "lb": "Salut!",
@@ -663,9 +995,17 @@
   "lb": "Samschdes schlofen ech laang.",
   "t": 1795000711794
  },
+ "sandwich": {
+  "lb": "e Sandwich",
+  "t": 1798635811770
+ },
  "schaffen": {
   "lb": "schaffen",
   "t": 1793804722944
+ },
+ "schein": {
+  "lb": "schéin",
+  "t": 1798635537085
  },
  "scheinen-dag": {
   "lb": "Schéinen Dag!",
@@ -679,9 +1019,21 @@
   "lb": "Schlecht.",
   "t": 1793804722944
  },
+ "schlecht-adj": {
+  "lb": "schlecht",
+  "t": 1798635516830
+ },
  "schlofen": {
   "lb": "schlofen",
   "t": 1793804722944
+ },
+ "schueberfouer": {
+  "lb": "d'Schueberfouer",
+  "t": 1798635437751
+ },
+ "schwaarz": {
+  "lb": "schwaarz",
+  "t": 1798635559005
  },
  "schwatz-du-lb": {
   "lb": "Schwätz du Lëtzebuergesch?",
@@ -695,6 +1047,10 @@
   "lb": "Schwätzt Dir Lëtzebuergesch?",
   "t": 1793804722944
  },
+ "schweier": {
+  "lb": "schwéier",
+  "t": 1798635545503
+ },
  "schwester": {
   "lb": "d'Schwëster",
   "t": 1793804722944
@@ -703,13 +1059,25 @@
   "lb": "sechs",
   "t": 1793804722944
  },
+ "seier": {
+  "lb": "séier",
+  "t": 1798635525983
+ },
+ "si-heescht": {
+  "lb": "Si heescht …",
+  "t": 1798635787382
+ },
+ "si-huet-laang-hoer": {
+  "lb": "Si huet laang Hoer an e Brëll.",
+  "t": 1798635733774
+ },
  "siechzeng": {
   "lb": "siechzéng",
   "t": 1793804722944
  },
  "sinn": {
   "lb": "sinn",
-  "t": 1793804722944
+  "t": 1798635838259
  },
  "siwen": {
   "lb": "siwen",
@@ -738,6 +1106,22 @@
  "spazeieren": {
   "lb": "spazéieren",
   "t": 1795000780306
+ },
+ "stack-kuch": {
+  "lb": "e Stéck Kuch",
+  "t": 1798635814304
+ },
+ "stad": {
+  "lb": "d'Stad",
+  "t": 1798635710254
+ },
+ "supermarche": {
+  "lb": "de Supermarché",
+  "t": 1798635366943
+ },
+ "tatta": {
+  "lb": "d'Tatta",
+  "t": 1798635750926
  },
  "tei": {
   "lb": "den Téi",
@@ -787,6 +1171,10 @@
   "lb": "Vu wou kommt Dir?",
   "t": 1793804722944
  },
+ "waarm": {
+  "lb": "waarm",
+  "t": 1798635531532
+ },
  "waasser": {
   "lb": "d'Waasser",
   "t": 1793804722944
@@ -794,6 +1182,10 @@
  "wain": {
   "lb": "de Wäin",
   "t": 1793804722944
+ },
+ "waiss": {
+  "lb": "wäiss",
+  "t": 1798635561822
  },
  "wann-ech-gelift": {
   "lb": "wann ech gelift",
@@ -807,9 +1199,21 @@
   "lb": "Wat ass haut?",
   "t": 1793804722944
  },
+ "wat-hass-du-gaer": {
+  "lb": "Wat häss du gär?",
+  "t": 1798635819505
+ },
  "wat-heescht-dat": {
   "lb": "Wat heescht dat?",
   "t": 1793804722944
+ },
+ "wat-hues-du-gaer": {
+  "lb": "Wat hues du gär?",
+  "t": 1798635797768
+ },
+ "wat-huet-hien": {
+  "lb": "Wat huet hien / si / et?",
+  "t": 1798635729806
  },
  "wat-kascht-dat": {
   "lb": "Wat kascht dat?",
@@ -859,6 +1263,14 @@
   "lb": "Wéi al sidd Dir?",
   "t": 1793804722944
  },
+ "wei-ass-hien": {
+  "lb": "Wéi ass hien / si / et?",
+  "t": 1798635721372
+ },
+ "wei-eng-faarf": {
+  "lb": "Wéi eng Faarf ass et?",
+  "t": 1798635570708
+ },
  "wei-fuere-mir": {
   "lb": "Wéi fuere(n) mir?",
   "t": 1795000765367
@@ -875,6 +1287,10 @@
   "lb": "Wéi geet et Iech?",
   "t": 1793804722944
  },
+ "wei-gesaiit-hien-aus": {
+  "lb": "Wéi gesäit hien / si aus?",
+  "t": 1798635716471
+ },
  "wei-heeschs-du": {
   "lb": "Wéi heeschs du?",
   "t": 1793804722944
@@ -882,6 +1298,14 @@
  "wei-heescht-dir": {
   "lb": "Wéi heescht Dir?",
   "t": 1793804722944
+ },
+ "wei-heescht-si": {
+  "lb": "Wéi heescht si?",
+  "t": 1798635784866
+ },
+ "wei-kommen-ech-dohin": {
+  "lb": "Wéi kommen ech dohin?",
+  "t": 1798635490593
  },
  "wei-schreift-een": {
   "lb": "Wéi schreift een dat?",
@@ -911,6 +1335,18 @@
   "lb": "Wien?",
   "t": 1795000794788
  },
+ "wien-ass-dat": {
+  "lb": "Wien ass dat?",
+  "t": 1798635743041
+ },
+ "wien-hues-du-gaer": {
+  "lb": "Wien hues du gär?",
+  "t": 1798635800853
+ },
+ "witzeg": {
+  "lb": "witzeg",
+  "t": 1798635676840
+ },
  "woch": {
   "lb": "d'Woch",
   "t": 1793804722944
@@ -918,6 +1354,10 @@
  "wou": {
   "lb": "Wou?",
   "t": 1795000806140
+ },
+ "wou-ass-de-cafe": {
+  "lb": "Wou ass de Café?",
+  "t": 1798635468423
  },
  "wou-wunns-du": {
   "lb": "Wou wunns du?",
