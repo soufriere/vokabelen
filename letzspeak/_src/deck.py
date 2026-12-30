@@ -68,6 +68,117 @@ gi-mir-e-kaffi-drenken
 gi-mir-eppes-iessen
 spazeieren
 reesen
+
+merci-a-bis-geschwenn
+orangejus
+glas-waasser
+sandwich
+stack-kuch
+croissant
+wat-hass-du-gaer
+ech-haett-gaer-kaffi-kuch
+nach-eppes
+jo-weg
+hei-weg
+kanns-du-dat-widderhuelen
+en-moment
+gutt-gemaach
+baeckerei
+supermarche
+apdikt
+post
+aeppel
+keis
+banann
+jugurt
+flasch-waasser
+ech-haett-gaer-e-brout
+dat-kascht-2-euro
+gare
+restaurant
+chreschtmaart
+schueberfouer
+riichtaus
+lenks
+riets
+hei-do
+mir-huelen-den-tram
+entschellegt-wou-ass
+wou-ass-de-cafe
+de-cafe-ass-riets
+d-gare-ass-riichtaus
+riichtaus-dann-lenks
+gei-riichtaus
+wei-kommen-ech-dohin
+ech-gi-gaer-op-de-chreschtmaart
+grouss
+kleng
+al
+nei
+gutt
+schlecht-adj
+deier
+belleg
+seier
+lues
+waarm
+kal
+schein
+ellen
+liicht
+schwéier
+rout
+blo
+greng
+giel
+schwaarz
+waiss
+brong
+gro
+wei-eng-faarf
+den-auto-ass-rout
+frendlech
+witzeg
+leif
+roueg
+lieweg
+gemittlech
+leschteg
+jonk
+hoer
+laang-hoer
+kuerz-hoer
+aen
+brell
+baart
+hond
+stad
+wei-gesaiit-hien-aus
+wei-ass-hien
+hien-ass-grouss-frendlech
+wat-huet-hien
+si-huet-laang-hoer
+et-ass-blo-a-kleng
+jo-dat-stemmt
+wien-ass-dat
+geschwester
+grousselteren
+tatta
+monni
+kolleg
+persoun
+musek
+dat-ass-meng-mamm
+dat-ass-de-sam
+hues-du-geschwester
+jo-ech-hunn-e-brudder
+nee-keng-geschwester
+wei-heescht-si
+si-heescht
+ech-hunn-gaer
+ech-hunn-dech-gaer
+wat-hues-du-gaer
+wien-hues-du-gaer
 """.split())
 MODULES = {
  1: ("Moien!", "Saluer et remercier", "Greetings & thanks"),
@@ -80,6 +191,10 @@ MODULES = {
  8: ("Am Café", "Au café", "At the café"),
  9: ("Wichteg Verben", "Verbes importants", "Key verbs"),
  10: ("Froen", "Questions et en cours", "Questions & in class"),
+ 11: ("Am Buttek", "Au magasin", "At the shop"),
+ 12: ("An der Stad", "En ville", "Around town"),
+ 13: ("Saachen beschreiwen", "Décrire les choses", "Describing things"),
+ 14: ("Meng Famill a meng Frënn", "Ma famille et mes amis", "My family and friends"),
 }
 RAW = {
 1: """
@@ -103,6 +218,7 @@ entschellegt | Entschëllegt! | Excusez-moi ! / Pardon ! | Excuse me! / Sorry! |
 glaichfalls | Gläichfalls! | De même ! / Vous aussi ! | You too! / Likewise! |
 bis-sonndes | Bis Sonndes! | À dimanche ! | See you on Sunday! |
 merci-a-bis-dei-naechst-keier | Merci a bis déi nächst Kéier! | Merci et à la prochaine ! | Thanks, see you next time! |
+merci-a-bis-geschwenn | Merci a bis geschwënn! | Merci et à bientôt ! | Thanks and see you soon! |
 """,
 2: """
 wei-geet-et | Wéi geet et? | Ça va ? | How are you? |
@@ -274,7 +390,7 @@ kand | d'Kand | l'enfant | the child |
 kanner | d'Kanner | les enfants | the children |
 mann | de Mann | l'homme / le mari | the man / the husband |
 fra | d'Fra | la femme / l'épouse | the woman / the wife |
-bopi | de Bopi | le grand-père | the grandfather |
+bopi | de Bopa | le grand-père | the grandfather |
 bomi | d'Bomi | la grand-mère | the grandmother |
 frend | de Frënd / d'Frëndin | l'ami / l'amie | the friend (m / f) |
 hues-du-kanner | Hues du Kanner? | Tu as des enfants ? | Do you have children? |
@@ -303,6 +419,16 @@ gudden-appetit | Gudden Appetit! | Bon appétit ! | Enjoy your meal! |
 prost | Prost! | Santé ! | Cheers! |
 gi-mir-e-kaffi-drenken | Gi(nn) mir e Kaffi drénken? | On va boire un café ? | Shall we go for a coffee? |
 gi-mir-eppes-iessen | Gi(nn) mir eppes iessen? | On va manger quelque chose ? | Shall we go and eat something? |
+orangejus | Orangëjus | le jus d'orange | orange juice |
+glas-waasser | e Glas Waasser | un verre d'eau | a glass of water |
+sandwich | e Sandwich | un sandwich | a sandwich |
+stack-kuch | e Stéck Kuch | un morceau de gâteau | a piece of cake |
+croissant | e Croissant | un croissant | a croissant |
+wat-hass-du-gaer | Wat häss du gär? | Qu'est-ce que tu voudrais ? | What would you like? |
+ech-haett-gaer-kaffi-kuch | Ech hätt gär e Kaffi an e Stéck Kuch, wann ech gelift. | Je voudrais un café et un morceau de gâteau, s'il vous plaît. | I would like a coffee and a piece of cake, please. |
+nach-eppes | Nach eppes? | Autre chose ? | Anything else? |
+jo-weg | Jo, wann ech gelift. | Oui, s'il vous plaît. | Yes, please. |
+hei-weg | Hei, wann ech gelift. | Voilà, s'il vous plaît. | Here you are. |
 """,
 9: """
 sinn | sinn | être | to be | ech sinn · du bass
@@ -341,6 +467,113 @@ wei-schreift-een | Wéi schreift een dat? | Ça s'écrit comment ? | How do you 
 eng-fro | Ech hunn eng Fro. | J'ai une question. | I have a question. |
 richteg | richteg | juste / correct | right / correct |
 falsch | falsch | faux | wrong |
+kanns-du-dat-widderhuelen | Kanns du dat widderhuelen? | Peux-tu répéter ça ? | Can you repeat that? |
+en-moment | E Moment, wann ech gelift. | Un moment, s'il vous plaît. | One moment, please. |
+gutt-gemaach | Gutt gemaach! | Bien joué ! | Well done! |
+""",
+11: """
+baeckerei | d'Bäckerei | la boulangerie | the bakery |
+supermarche | de Supermarché | le supermarché | the supermarket |
+apdikt | d'Apdikt | la pharmacie | the pharmacy |
+post | d'Post | la poste | the post office |
+aeppel | Äppel | des pommes | apples |
+keis | de Kéis | le fromage | cheese |
+banann | eng Banann | une banane | a banana |
+jugurt | e Jugurt | un yaourt | a yogurt |
+flasch-waasser | eng Fläsch Waasser | une bouteille d'eau | a bottle of water |
+ech-haett-gaer-e-brout | Ech hätt gär e Brout, wann ech gelift. | Je voudrais un pain, s'il vous plaît. | I would like a loaf of bread, please. | Ech hätt gär Äppel, … · Ech hätt gär d'Mëllech, …
+dat-kascht-2-euro | Dat kascht 2 Euro. | Ça coûte 2 euros. | That costs 2 euros. | Dat kascht 3 Euro.
+""",
+12: """
+gare | d'Gare | la gare | the train station |
+restaurant | de Restaurant | le restaurant | the restaurant |
+chreschtmaart | de Chrëschtmaart | le marché de Noël | the Christmas market |
+schueberfouer | d'Schueberfouer | la Schueberfouer (fête foraine) | the Luxembourg funfair |
+riichtaus | riichtaus | tout droit | straight ahead |
+lenks | lénks | à gauche | left / on the left |
+riets | riets | à droite | right / on the right |
+hei-do | hei / do | ici / là | here / over there |
+mir-huelen-den-tram | Mir huelen den Tram. | On prend le tram. | We take the tram. |
+entschellegt-wou-ass | Entschëllegt, wou ass …? | Excusez-moi, où est … ? | Excuse me, where is …? | Entschëllegt, wou ass d'Bäckerei?
+wou-ass-de-cafe | Wou ass de Café? | Où est le café ? | Where is the café? |
+de-cafe-ass-riets | De Café ass riets. | Le café est à droite. | The café is on the right. |
+d-gare-ass-riichtaus | D'Gare ass riichtaus. | La gare est tout droit. | The station is straight ahead. |
+riichtaus-dann-lenks | Riichtaus, da lénks. | Tout droit, puis à gauche. | Straight ahead, then left. |
+gei-riichtaus | Gei riichtaus! | Va tout droit ! | Go straight ahead! |
+wei-kommen-ech-dohin | Wéi kommen ech dohin? | Comment j'y vais ? | How do I get there? |
+ech-gi-gaer-op-de-chreschtmaart | Ech gi gär op de Chrëschtmaart. | J'aime aller au marché de Noël. | I like going to the Christmas market. |
+""",
+13: """
+grouss | grouss | grand | big / tall |
+kleng | kleng | petit | small / short |
+al | al | vieux / âgé | old |
+nei | nei | nouveau / neuf | new |
+gutt | gutt | bon | good |
+schlecht-adj | schlecht | mauvais | bad |
+deier | deier | cher | expensive |
+belleg | bëlleg | pas cher | cheap |
+seier | séier | rapide | fast |
+lues | lues | lent | slow |
+waarm | waarm | chaud | warm / hot |
+kal | kal | froid | cold |
+schein | schéin | joli / beau | pretty / nice |
+ellen | ellen | moche | ugly |
+liicht | liicht | facile / léger | easy / light |
+schwéier | schwéier | difficile / lourd | hard / heavy |
+rout | rout | rouge | red |
+blo | blo | bleu | blue |
+greng | gréng | vert | green |
+giel | giel | jaune | yellow |
+schwaarz | schwaarz | noir | black |
+waiss | wäiss | blanc | white |
+brong | brong | marron | brown |
+gro | gro | gris | grey |
+wei-eng-faarf | Wéi eng Faarf ass et? | C'est de quelle couleur ? | What colour is it? |
+den-auto-ass-rout | Den Auto ass rout. | La voiture est rouge. | The car is red. |
+frendlech | frëndlech | sympathique | friendly |
+witzeg | witzeg | drôle | funny |
+leif | léif | gentil / mignon | sweet / cute |
+roueg | roueg | calme | quiet |
+lieweg | lieweg | animé | lively |
+gemittlech | gemittlech | agréable / cosy | cosy / pleasant |
+leschteg | lëschteg | amusant | funny / fun |
+jonk | jonk | jeune | young |
+hoer | d'Hoer | les cheveux | hair |
+laang-hoer | laang Hoer | les cheveux longs | long hair |
+kuerz-hoer | kuerz Hoer | les cheveux courts | short hair |
+aen | d'Aen | les yeux | eyes |
+brell | e Brëll | des lunettes | glasses |
+baart | e Baart | une barbe | a beard |
+hond | den Hond | le chien | the dog |
+stad | d'Stad | la ville | the city |
+wei-gesaiit-hien-aus | Wéi gesäit hien / si aus? | Il / elle ressemble à quoi ? | What does he / she look like? |
+wei-ass-hien | Wéi ass hien / si / et? | Il / elle / c'est comment ? | What is he / she / it like? |
+hien-ass-grouss-frendlech | Hien ass grouss a frëndlech. | Il est grand et sympathique. | He is tall and friendly. |
+wat-huet-hien | Wat huet hien / si / et? | Qu'est-ce qu'il / elle a ? | What does he / she / it have? |
+si-huet-laang-hoer | Si huet laang Hoer an e Brëll. | Elle a les cheveux longs et des lunettes. | She has long hair and glasses. |
+et-ass-blo-a-kleng | Et ass blo a kleng. | C'est bleu et petit. | It is blue and small. |
+jo-dat-stemmt | Jo, dat stëmmt! | Oui, c'est ça ! | Yes, that's right! |
+wien-ass-dat | Wien ass dat? | Qui est-ce ? | Who is that? |
+""",
+14: """
+geschwester | d'Geschwëster | les frères et sœurs | siblings |
+grousselteren | d'Grousselteren | les grands-parents | grandparents |
+tatta | d'Tatta | la tante | aunt |
+monni | de Monni | l'oncle | uncle |
+kolleg | e Kolleeg / eng Kollegin | un collègue / une collègue | a classmate / colleague |
+persoun | eng Persoun | une personne | a person |
+musek | d'Musek | la musique | music |
+dat-ass-meng-mamm | Dat ass meng Mamm. | C'est ma mère. | This is my mother. | Dat ass mäi Papp. · Dat ass mäi Brudder. · Dat ass meng Schwëster.
+dat-ass-de-sam | Dat ass de Sam. Hien ass mäi Brudder. | C'est Sam. C'est mon frère. | This is Sam. He is my brother. |
+hues-du-geschwester | Hues du Geschwëster? | Tu as des frères et sœurs ? | Do you have siblings? |
+jo-ech-hunn-e-brudder | Jo, ech hunn e Brudder. | Oui, j'ai un frère. | Yes, I have a brother. | Jo, ech hunn eng Schwëster.
+nee-keng-geschwester | Nee, ech hu(nn) keng Geschwëster. | Non, je n'ai pas de frères et sœurs. | No, I have no siblings. |
+wei-heescht-si | Wéi heescht si? | Elle s'appelle comment ? | What is her name? |
+si-heescht | Si heescht … | Elle s'appelle … | Her name is … | Si heescht Mia.
+ech-hunn-gaer | Ech hunn … gär. | J'aime … / J'adore … | I like … / I love … | Ech hunn Musek gär. · Ech hunn meng Famill gär.
+ech-hunn-dech-gaer | Ech hunn dech gär. | Je t'aime. | I love you. |
+wat-hues-du-gaer | Wat hues du gär? | Qu'est-ce que tu aimes ? | What do you like? |
+wien-hues-du-gaer | Wien hues du gär? | Qui aimes-tu ? | Who do you love? |
 """,
 }
 def deck():
