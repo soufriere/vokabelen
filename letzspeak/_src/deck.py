@@ -126,7 +126,7 @@ kal
 schein
 ellen
 liicht
-schwéier
+schweier
 rout
 blo
 greng
@@ -499,7 +499,7 @@ wou-ass-de-cafe | Wou ass de Café? | Où est le café ? | Where is the café? |
 de-cafe-ass-riets | De Café ass riets. | Le café est à droite. | The café is on the right. |
 d-gare-ass-riichtaus | D'Gare ass riichtaus. | La gare est tout droit. | The station is straight ahead. |
 riichtaus-dann-lenks | Riichtaus, da lénks. | Tout droit, puis à gauche. | Straight ahead, then left. |
-gei-riichtaus | Gei riichtaus! | Va tout droit ! | Go straight ahead! |
+gei-riichtaus | Géi riichtaus! | Va tout droit ! | Go straight ahead! |
 wei-kommen-ech-dohin | Wéi kommen ech dohin? | Comment j'y vais ? | How do I get there? |
 ech-gi-gaer-op-de-chreschtmaart | Ech gi gär op de Chrëschtmaart. | J'aime aller au marché de Noël. | I like going to the Christmas market. |
 """,
@@ -519,7 +519,7 @@ kal | kal | froid | cold |
 schein | schéin | joli / beau | pretty / nice |
 ellen | ellen | moche | ugly |
 liicht | liicht | facile / léger | easy / light |
-schwéier | schwéier | difficile / lourd | hard / heavy |
+schweier | schwéier | difficile / lourd | hard / heavy |
 rout | rout | rouge | red |
 blo | blo | bleu | blue |
 greng | gréng | vert | green |
