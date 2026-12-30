@@ -28,7 +28,9 @@ if "letzspeak-vocab-v1" not in rd("body.html"): errs.append("storage KEY in body
 if errs: sys.exit("BUILD REFUSED (would break student progress):\n - " + "\n - ".join(errs))
 moved = {i: (reg["ids"][i], m) for i, m in cur_ids.items() if i in reg["ids"] and reg["ids"][i] != m}
 if moved: print(f"note: words moved between modules (progress kept): {moved}")
-reg["ids"].update(cur_ids); reg["modules"] = max(reg["modules"], len(nums))
+reg["ids"].update(cur_ids); live_mods = {c["m"] for c in deck}
+mods_live = {k: v for k, v in mods.items() if int(k) in live_mods}  # modules whose words are all still pending stay hidden from the trainer
+reg["modules"] = max(reg["modules"], len(mods_live))
 json.dump(reg, open(reg_p, "w", encoding="utf8"), ensure_ascii=False, indent=0, sort_keys=True)
 live = {i: v["lb"] for i, v in man.items() if os.path.exists(os.path.join(ROOT, "audio", i + ".mp3"))}
 live_t = {i: man[i].get("t") or 0 for i in live}
@@ -37,7 +39,7 @@ audio = {i: 1 for i, lb in live.items() if cur.get(i) == lb}
 stale = sorted(i for i, lb in live.items() if i in cur and cur[i] != lb)
 head = rd("head.html").replace("<title>Margots Kaarten</title>", '<title>Lëtz Speak Vocab</title>\n<meta name="description" content="Lëtzebuergesch fir Ufänker · luxembourgeois pour débutants · Luxembourgish for beginners">\n<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 3 3%22%3E%3Crect width=%223%22 height=%221%22 fill=%22%23C8323A%22/%3E%3Crect y=%221%22 width=%223%22 height=%221%22 fill=%22%23fff%22/%3E%3Crect y=%222%22 width=%223%22 height=%221%22 fill=%22%234AA3DF%22/%3E%3C/svg%3E">')
 J = lambda o: json.dumps(o, ensure_ascii=False)
-def sub(t): return t.replace("__MODULES__", J(mods)).replace("__DECK__", J(deck)).replace("__AUDIO__", J(audio))
+def sub(t): return t.replace("__MODULES__", J(mods_live)).replace("__DECK__", J(deck)).replace("__AUDIO__", J(audio))
 gc = (f'\n<script data-goatcounter="https://{GOATCOUNTER}.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>\n' if GOATCOUNTER else "")
 open(os.path.join(ROOT, "index.html"), "w", encoding="utf8").write(head + sub(rd("body.html")) + gc)
 open(os.path.join(ROOT, "record", "index.html"), "w", encoding="utf8").write(head.replace("<title>Lëtz Speak Vocab</title>", "<title>Lëtz Speak · Recorder</title>") + rd("rec_body.html").replace("__MODULES__", J(mods)).replace("__DECK__", J(rec_deck)).replace("__AUDIO_T__", J(live_t)).replace("__AUDIO__", J(live)))
