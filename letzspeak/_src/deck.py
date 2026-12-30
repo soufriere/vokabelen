@@ -468,7 +468,7 @@ eng-fro | Ech hunn eng Fro. | J'ai une question. | I have a question. |
 richteg | richteg | juste / correct | right / correct |
 falsch | falsch | faux | wrong |
 kanns-du-dat-widderhuelen | Kanns du dat widderhuelen? | Peux-tu répéter ça ? | Can you repeat that? |
-en-moment | En Moment, wann ech gelift. | Un moment, s'il vous plaît. | One moment, please. |
+en-moment | E Moment, wann ech gelift. | Un moment, s'il vous plaît. | One moment, please. |
 gutt-gemaach | Gutt gemaach! | Bien joué ! | Well done! |
 """,
 11: """
@@ -477,7 +477,7 @@ supermarche | de Supermarché | le supermarché | the supermarket |
 apdikt | d'Apdikt | la pharmacie | the pharmacy |
 post | d'Post | la poste | the post office |
 aeppel | Äppel | des pommes | apples |
-keis | Kéis | le fromage | cheese |
+keis | de Kéis | le fromage | cheese |
 banann | eng Banann | une banane | a banana |
 jugurt | e Jugurt | un yaourt | a yogurt |
 flasch-waasser | eng Fläsch Waasser | une bouteille d'eau | a bottle of water |
@@ -542,15 +542,15 @@ hoer | d'Hoer | les cheveux | hair |
 laang-hoer | laang Hoer | les cheveux longs | long hair |
 kuerz-hoer | kuerz Hoer | les cheveux courts | short hair |
 aen | d'Aen | les yeux | eyes |
-brell | eng Brëll | des lunettes | glasses |
-baart | ee Baart | une barbe | a beard |
+brell | e Brëll | des lunettes | glasses |
+baart | e Baart | une barbe | a beard |
 hond | den Hond | le chien | the dog |
 stad | d'Stad | la ville | the city |
 wei-gesaiit-hien-aus | Wéi gesäit hien / si aus? | Il / elle ressemble à quoi ? | What does he / she look like? |
 wei-ass-hien | Wéi ass hien / si / et? | Il / elle / c'est comment ? | What is he / she / it like? |
 hien-ass-grouss-frendlech | Hien ass grouss a frëndlech. | Il est grand et sympathique. | He is tall and friendly. |
 wat-huet-hien | Wat huet hien / si / et? | Qu'est-ce qu'il / elle a ? | What does he / she / it have? |
-si-huet-laang-hoer | Si huet laang Hoer an eng Brëll. | Elle a les cheveux longs et des lunettes. | She has long hair and glasses. |
+si-huet-laang-hoer | Si huet laang Hoer an e Brëll. | Elle a les cheveux longs et des lunettes. | She has long hair and glasses. |
 et-ass-blo-a-kleng | Et ass blo a kleng. | C'est bleu et petit. | It is blue and small. |
 jo-dat-stemmt | Jo, dat stëmmt! | Oui, c'est ça ! | Yes, that's right! |
 wien-ass-dat | Wien ass dat? | Qui est-ce ? | Who is that? |
@@ -560,14 +560,14 @@ geschwester | d'Geschwëster | les frères et sœurs | siblings |
 grousselteren | d'Grousselteren | les grands-parents | grandparents |
 tatta | d'Tatta | la tante | aunt |
 monni | de Monni | l'oncle | uncle |
-kolleg | e Kolleg / eng Kollegin | un collègue / une collègue | a classmate / colleague |
+kolleg | e Kolleeg / eng Kollegin | un collègue / une collègue | a classmate / colleague |
 persoun | eng Persoun | une personne | a person |
 musek | d'Musek | la musique | music |
 dat-ass-meng-mamm | Dat ass meng Mamm. | C'est ma mère. | This is my mother. | Dat ass mäi Papp. · Dat ass mäi Brudder. · Dat ass meng Schwëster.
 dat-ass-de-sam | Dat ass de Sam. Hien ass mäi Brudder. | C'est Sam. C'est mon frère. | This is Sam. He is my brother. |
 hues-du-geschwester | Hues du Geschwëster? | Tu as des frères et sœurs ? | Do you have siblings? |
 jo-ech-hunn-e-brudder | Jo, ech hunn e Brudder. | Oui, j'ai un frère. | Yes, I have a brother. | Jo, ech hunn eng Schwëster.
-nee-keng-geschwester | Nee, ech hunn keng Geschwëster. | Non, je n'ai pas de frères et sœurs. | No, I have no siblings. |
+nee-keng-geschwester | Nee, ech hu(nn) keng Geschwëster. | Non, je n'ai pas de frères et sœurs. | No, I have no siblings. |
 wei-heescht-si | Wéi heescht si? | Elle s'appelle comment ? | What is her name? |
 si-heescht | Si heescht … | Elle s'appelle … | Her name is … | Si heescht Mia.
 ech-hunn-gaer | Ech hunn … gär. | J'aime … / J'adore … | I like … / I love … | Ech hunn Musek gär. · Ech hunn meng Famill gär.
