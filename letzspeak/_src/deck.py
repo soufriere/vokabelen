@@ -390,7 +390,7 @@ kand | d'Kand | l'enfant | the child |
 kanner | d'Kanner | les enfants | the children |
 mann | de Mann | l'homme / le mari | the man / the husband |
 fra | d'Fra | la femme / l'épouse | the woman / the wife |
-bopi | de Bopi | le grand-père | the grandfather |
+bopi | de Bopa | le grand-père | the grandfather |
 bomi | d'Bomi | la grand-mère | the grandmother |
 frend | de Frënd / d'Frëndin | l'ami / l'amie | the friend (m / f) |
 hues-du-kanner | Hues du Kanner? | Tu as des enfants ? | Do you have children? |
